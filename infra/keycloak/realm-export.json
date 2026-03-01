@@ -4,10 +4,18 @@
   "sslRequired": "none",
   "roles": {
     "realm": [
-      { "name": "ROLE_ADMIN" },
-      { "name": "ROLE_MANAGER" },
-      { "name": "ROLE_HR" },
-      { "name": "ROLE_EMPLOYEE" }
+      {
+        "name": "ROLE_ADMIN"
+      },
+      {
+        "name": "ROLE_MANAGER"
+      },
+      {
+        "name": "ROLE_HR"
+      },
+      {
+        "name": "ROLE_EMPLOYEE"
+      }
     ]
   },
   "clients": [
@@ -72,33 +80,90 @@
     {
       "username": "admin",
       "enabled": true,
-      "credentials": [{ "type": "password", "value": "admin", "temporary": false }],
-      "realmRoles": ["ROLE_ADMIN"]
+      "credentials": [
+        {
+          "type": "password",
+          "value": "admin",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "ROLE_ADMIN"
+      ],
+      "firstName": "Admin",
+      "lastName": "User",
+      "email": "admin@univerliga.local",
+      "emailVerified": true,
+      "requiredActions": []
     },
     {
       "username": "manager",
       "enabled": true,
-      "credentials": [{ "type": "password", "value": "manager", "temporary": false }],
-      "realmRoles": ["ROLE_MANAGER"]
+      "credentials": [
+        {
+          "type": "password",
+          "value": "manager",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "ROLE_MANAGER"
+      ],
+      "firstName": "Manager",
+      "lastName": "User",
+      "email": "manager@univerliga.local",
+      "emailVerified": true,
+      "requiredActions": []
     },
     {
       "username": "hr",
       "enabled": true,
-      "credentials": [{ "type": "password", "value": "hr", "temporary": false }],
-      "realmRoles": ["ROLE_HR"]
+      "credentials": [
+        {
+          "type": "password",
+          "value": "hr",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "ROLE_HR"
+      ],
+      "firstName": "Hr",
+      "lastName": "User",
+      "email": "hr@univerliga.local",
+      "emailVerified": true,
+      "requiredActions": []
     },
     {
       "username": "employee",
       "enabled": true,
-      "credentials": [{ "type": "password", "value": "employee", "temporary": false }],
-      "realmRoles": ["ROLE_EMPLOYEE"]
+      "credentials": [
+        {
+          "type": "password",
+          "value": "employee",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "ROLE_EMPLOYEE"
+      ],
+      "firstName": "Employee",
+      "lastName": "User",
+      "email": "employee@univerliga.local",
+      "emailVerified": true,
+      "requiredActions": []
     },
     {
       "username": "service-account-univerliga-provisioning",
       "enabled": true,
       "serviceAccountClientId": "univerliga-provisioning",
       "clientRoles": {
-        "realm-management": ["manage-users", "query-users", "view-users", "view-realm"]
+        "realm-management": [
+          "manage-users",
+          "query-users",
+          "view-users",
+          "view-realm"
+        ]
       }
     }
   ]

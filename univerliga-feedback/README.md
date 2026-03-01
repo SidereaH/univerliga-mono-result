@@ -148,8 +148,43 @@ curl -s -X DELETE -H "Authorization: Bearer $TOKEN" \
 - `FEEDBACK_DB_URL`
 - `FEEDBACK_DB_USER`
 - `FEEDBACK_DB_PASSWORD`
+- `RABBIT_HOST`
+- `RABBIT_PORT`
+- `RABBIT_USER`
+- `RABBIT_PASS`
+- `APP_MESSAGING_ENABLED`
+- `APP_MESSAGING_EXCHANGE` (default `univerliga.feedback.events`)
 - `KEYCLOAK_ISSUER_URI`
 - `APP_MODE=dev|prod`
+
+## Published events (for analytics ingestion)
+- Routing keys:
+  - `feedback.review.created`
+  - `feedback.review.updated`
+  - `feedback.review.deleted`
+- Envelope:
+```json
+{
+  "eventId":"uuid",
+  "type":"FeedbackCreated",
+  "occurredAt":"ISO-8601",
+  "source":"feedback-service",
+  "payload":{
+    "feedbackId":"rev_x",
+    "authorPersonId":"p_1",
+    "targetPersonId":"p_2",
+    "targetName":"p_2",
+    "departmentId":"d_1",
+    "teamId":"t_2",
+    "categoryId":"cat_communication",
+    "categoryName":"Коммуникация",
+    "subcategoryId":"sub_communication_good",
+    "subcategoryName":"Доброжелательная коммуникация",
+    "rating":5,
+    "feedbackDate":"2026-03-01"
+  }
+}
+```
 
 ## Tests
 Покрыты сценарии:

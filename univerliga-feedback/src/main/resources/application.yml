@@ -14,6 +14,11 @@ spring:
         format_sql: true
   flyway:
     enabled: true
+  rabbitmq:
+    host: ${RABBIT_HOST:localhost}
+    port: ${RABBIT_PORT:5672}
+    username: ${RABBIT_USER:guest}
+    password: ${RABBIT_PASS:guest}
   security:
     oauth2:
       resourceserver:
@@ -23,6 +28,9 @@ spring:
 app:
   mode: ${APP_MODE:dev}
   version: 0.1.0
+  messaging:
+    enabled: ${APP_MESSAGING_ENABLED:true}
+    exchange: ${APP_MESSAGING_EXCHANGE:univerliga.feedback.events}
 
 management:
   endpoints:

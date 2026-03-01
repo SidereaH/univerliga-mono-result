@@ -9,6 +9,7 @@ import com.univerliga.feedback.dto.ReviewListResponse;
 import com.univerliga.feedback.dto.ReviewResponse;
 import com.univerliga.feedback.dto.UpdateReviewRequest;
 import com.univerliga.feedback.error.ApiException;
+import com.univerliga.feedback.messaging.FeedbackEventPublisher;
 import com.univerliga.feedback.model.ContextType;
 import com.univerliga.feedback.model.Polarity;
 import com.univerliga.feedback.model.Review;
@@ -38,15 +39,18 @@ public class ReviewService {
     private final SubcategoryRepository subcategoryRepository;
     private final CurrentUserProvider currentUserProvider;
     private final ReviewMapper reviewMapper;
+    private final FeedbackEventPublisher eventPublisher;
 
     public ReviewService(ReviewRepository reviewRepository,
                          SubcategoryRepository subcategoryRepository,
                          CurrentUserProvider currentUserProvider,
-                         ReviewMapper reviewMapper) {
+                         ReviewMapper reviewMapper,
+                         FeedbackEventPublisher eventPublisher) {
         this.reviewRepository = reviewRepository;
         this.subcategoryRepository = subcategoryRepository;
         this.currentUserProvider = currentUserProvider;
         this.reviewMapper = reviewMapper;
+        this.eventPublisher = eventPublisher;
     }
 
     @Transactional
@@ -75,7 +79,9 @@ public class ReviewService {
         review.setComment(request.comment());
         review.setTags(new HashSet<>(tags));
 
-        return reviewMapper.toPublic(reviewRepository.save(review));
+        Review saved = reviewRepository.save(review);
+        eventPublisher.publishCreated(saved, user);
+        return reviewMapper.toPublic(saved);
     }
 
     @Transactional
@@ -98,7 +104,9 @@ public class ReviewService {
         review.setTags(new HashSet<>(tags));
         review.setUpdatedAt(OffsetDateTime.now());
 
-        return reviewMapper.toPublic(reviewRepository.save(review));
+        Review saved = reviewRepository.save(review);
+        eventPublisher.publishUpdated(saved, user);
+        return reviewMapper.toPublic(saved);
     }
 
     @Transactional(readOnly = true)
@@ -135,11 +143,13 @@ public class ReviewService {
 
     @Transactional
     public DeleteResponse delete(String reviewId) {
+        CurrentUser user = currentUserProvider.get();
         Review review = reviewRepository.findByIdAndDeletedFalse(reviewId)
                 .orElseThrow(() -> new ApiException(HttpStatus.NOT_FOUND, "REVIEW_NOT_FOUND", "Review not found"));
         review.setDeleted(true);
         review.setUpdatedAt(OffsetDateTime.now());
-        reviewRepository.save(review);
+        Review saved = reviewRepository.save(review);
+        eventPublisher.publishDeleted(saved, user);
         return new DeleteResponse(true);
     }
 

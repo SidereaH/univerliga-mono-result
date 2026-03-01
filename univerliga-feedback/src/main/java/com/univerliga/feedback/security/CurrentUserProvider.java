@@ -38,7 +38,16 @@ public class CurrentUserProvider {
             personId = resolveDevMapping(username);
         }
 
-        return new CurrentUser(username, personId, roles);
+        String departmentId = jwt.getClaimAsString("departmentId");
+        String teamId = jwt.getClaimAsString("teamId");
+        if (departmentId == null || departmentId.isBlank()) {
+            departmentId = "d_unknown";
+        }
+        if (teamId == null || teamId.isBlank()) {
+            teamId = "t_unknown";
+        }
+
+        return new CurrentUser(username, personId, departmentId, teamId, roles);
     }
 
     private String resolveDevMapping(String username) {

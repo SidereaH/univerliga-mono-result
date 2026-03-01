@@ -1,4 +1,11 @@
 services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: feedback-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
   feedback-db:
     image: postgres:16
     container_name: feedback-db
@@ -52,11 +59,18 @@ services:
       FEEDBACK_DB_URL: jdbc:postgresql://feedback-db:5432/feedback_db
       FEEDBACK_DB_USER: feedback_user
       FEEDBACK_DB_PASSWORD: feedback_pass
+      RABBIT_HOST: rabbitmq
+      RABBIT_PORT: 5672
+      RABBIT_USER: guest
+      RABBIT_PASS: guest
+      APP_MESSAGING_ENABLED: "true"
+      APP_MESSAGING_EXCHANGE: univerliga.feedback.events
       KEYCLOAK_ISSUER_URI: http://keycloak:8080/realms/univerliga
       APP_MODE: dev
     ports:
       - "8080:8080"
     depends_on:
+      - rabbitmq
       - feedback-db
       - keycloak
 

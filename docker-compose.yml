@@ -142,12 +142,20 @@ services:
       FEEDBACK_DB_URL: jdbc:postgresql://feedback-db:5432/feedback_db
       FEEDBACK_DB_USER: feedback_user
       FEEDBACK_DB_PASSWORD: feedback_pass
+      RABBIT_HOST: rabbitmq
+      RABBIT_PORT: 5672
+      RABBIT_USER: guest
+      RABBIT_PASS: guest
+      APP_MESSAGING_ENABLED: "true"
+      APP_MESSAGING_EXCHANGE: univerliga.feedback.events
       KEYCLOAK_ISSUER_URI: http://keycloak:8080/realms/univerliga
       APP_MODE: prod
     ports:
       - "8083:8080"
     depends_on:
       feedback-db:
+        condition: service_healthy
+      rabbitmq:
         condition: service_healthy
       keycloak:
         condition: service_started
@@ -160,13 +168,24 @@ services:
       DB_URL: jdbc:postgresql://analytics-db:5432/analytics
       DB_USER: analytics
       DB_PASSWORD: analytics
+      RABBIT_HOST: rabbitmq
+      RABBIT_PORT: 5672
+      RABBIT_USER: guest
+      RABBIT_PASS: guest
       KEYCLOAK_ISSUER_URI: http://keycloak:8080/realms/univerliga
       PROVISIONING_MODE: readmodel
       ANALYTICS_FEATURE_NETWORK: "false"
+      ANALYTICS_INGESTION_BROKER_ENABLED: "true"
+      ANALYTICS_INGESTION_BROKER_EXCHANGE: univerliga.feedback.events
+      ANALYTICS_INGESTION_BROKER_QUEUE: univerliga.analytics.feedback.inbox
+      ANALYTICS_INGESTION_BROKER_DLQ: univerliga.analytics.feedback.dlq
+      ANALYTICS_INGESTION_BROKER_ROUTING_KEYS: feedback.review.created,feedback.review.updated,feedback.review.deleted
     ports:
       - "8084:8080"
     depends_on:
       analytics-db:
+        condition: service_healthy
+      rabbitmq:
         condition: service_healthy
       keycloak:
         condition: service_started
