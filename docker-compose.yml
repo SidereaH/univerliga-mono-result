@@ -231,7 +231,6 @@ services:
       GATEWAY_AUTH_CLIENT_SECRET: gateway-secret
       CRM_BASE_URL: http://crm-service:8080
       FEEDBACK_BASE_URL: http://feedback-service:8080
-      REPORTING_BASE_URL: http://analytics-service:8080
       ANALYTICS_BASE_URL: http://analytics-service:8080
     ports:
       - "8080:8080"
