@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-jdbc",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-jdbc-6.1.17.jar",
+          "url": "spring-jdbc-6.1.17.jar",
+          "size": 467641,
+          "sha512": "cf0e039a74ef0d72cc159e0139beb3fab92175fdac756cd73c3c8a43eae77fc72029bfaa7a00ad000302a67ffa5057eba1097f999eb94af97f3b115576296f5c",
+          "sha256": "4c08502ac7059b3789acabacd2033916467914c701042c04d2b34e85aae29e29",
+          "sha1": "917a55cca0ba8e073db473d80d767a589268e2e4",
+          "md5": "e939e86f4137a422416687505f77fe41"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-jdbc-6.1.17.jar",
+          "url": "spring-jdbc-6.1.17.jar",
+          "size": 467641,
+          "sha512": "cf0e039a74ef0d72cc159e0139beb3fab92175fdac756cd73c3c8a43eae77fc72029bfaa7a00ad000302a67ffa5057eba1097f999eb94af97f3b115576296f5c",
+          "sha256": "4c08502ac7059b3789acabacd2033916467914c701042c04d2b34e85aae29e29",
+          "sha1": "917a55cca0ba8e073db473d80d767a589268e2e4",
+          "md5": "e939e86f4137a422416687505f77fe41"
+        }
+      ]
+    }
+  ]
+}

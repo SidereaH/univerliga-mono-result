@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-test-autoconfigure",
+    "version": "3.3.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "3.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-test-autoconfigure-3.3.10.jar",
+          "url": "spring-boot-test-autoconfigure-3.3.10.jar",
+          "size": 223002,
+          "sha512": "c569c80fc58e2742b3fb8b8df03b511100cb3aa562ed46d810523d9dec3621e7040f35db13f6c657d2976b9bdb65283c60b17223c149e5693405379433c16266",
+          "sha256": "08321fa257e21422a0b615bc75dd4d769ae244929b0f2d306950daa1cf8eaf11",
+          "sha1": "f178fa676c97c93408b823973e47daf29c0e4021",
+          "md5": "46851bcfdb2014b22841c5c4cb8c2649"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-test",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "3.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-test-autoconfigure-3.3.10.jar",
+          "url": "spring-boot-test-autoconfigure-3.3.10.jar",
+          "size": 223002,
+          "sha512": "c569c80fc58e2742b3fb8b8df03b511100cb3aa562ed46d810523d9dec3621e7040f35db13f6c657d2976b9bdb65283c60b17223c149e5693405379433c16266",
+          "sha256": "08321fa257e21422a0b615bc75dd4d769ae244929b0f2d306950daa1cf8eaf11",
+          "sha1": "f178fa676c97c93408b823973e47daf29c0e4021",
+          "md5": "46851bcfdb2014b22841c5c4cb8c2649"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-test-autoconfigure-3.3.10-javadoc.jar",
+          "url": "spring-boot-test-autoconfigure-3.3.10-javadoc.jar",
+          "size": 492844,
+          "sha512": "eeaadb2d118f4763929534b4f7dde07f252ec554f32acf548222c9f8ddd4ea0be2abb921e3879250a4003fd75df25d8b6ab8c79e2ec5721786f184e851b4d785",
+          "sha256": "04f8802a54756ed8ace82bc2b04bf3f859ffc00cfcdeb287fe98dd055ace07bf",
+          "sha1": "9f6a93c60ead005b4cf9f0c5f5e8a59f9c7940d0",
+          "md5": "b81d28959a02991fb5509f048f5ed457"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-test-autoconfigure-3.3.10-sources.jar",
+          "url": "spring-boot-test-autoconfigure-3.3.10-sources.jar",
+          "size": 223623,
+          "sha512": "d2acc90475ee77944b60623276379a3d3a3b242bfcc335380ffd4974c0e04ce727f8ed4f587289184c9fe9ede1097738cfa972144ed8941e273ae33cbb6bb579",
+          "sha256": "eb9a1edce2bdf524eef8c9b094d843c6c4961e5d1d69d8a3b5ed9d2b2204a57d",
+          "sha1": "3fc60b4be99f7d6d9accbd7559e5ad5596b08d36",
+          "md5": "b44c6b415af48945b94c95c62461dfeb"
+        }
+      ]
+    }
+  ]
+}

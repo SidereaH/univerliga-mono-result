@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-oauth2-core",
+    "version": "6.3.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.7"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-core-6.3.7.jar",
+          "url": "spring-security-oauth2-core-6.3.7.jar",
+          "size": 105370,
+          "sha512": "c48ec20156d75cba3b57df210f6cb950cd0f228617668a319fb558074d922bec5362a134d7e4e0238f06e834955e9998123ca7a6747520f7ee601c023c4e1006",
+          "sha256": "3abd4607a809e2ede204dd8c978437b7d86d09dd107e378dd47cfe942678446b",
+          "sha1": "fe3f3445c9f2bf963df156cd89280f5fd5dbe563",
+          "md5": "8705ea0bff589fd9ef3c71db28e70c9e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.7"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-core-6.3.7.jar",
+          "url": "spring-security-oauth2-core-6.3.7.jar",
+          "size": 105370,
+          "sha512": "c48ec20156d75cba3b57df210f6cb950cd0f228617668a319fb558074d922bec5362a134d7e4e0238f06e834955e9998123ca7a6747520f7ee601c023c4e1006",
+          "sha256": "3abd4607a809e2ede204dd8c978437b7d86d09dd107e378dd47cfe942678446b",
+          "sha1": "fe3f3445c9f2bf963df156cd89280f5fd5dbe563",
+          "md5": "8705ea0bff589fd9ef3c71db28e70c9e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-core-6.3.7-javadoc.jar",
+          "url": "spring-security-oauth2-core-6.3.7-javadoc.jar",
+          "size": 359820,
+          "sha512": "d5b3a1d5ade2c7aa31f01cedb79fcb16a0ef7128d5a312c5f6980219022c04f8187054ba9ea041bbc959cf7372ca1f49e9987cb40c841f99c306cabf46a6a0b1",
+          "sha256": "fe762c776d89e6def71c9721cf0b0e8cc88c1afde81f0ef819de41fde695dc63",
+          "sha1": "b35e16256543e23795490e6b6506dacbdd4ae941",
+          "md5": "0907efe371a9488bb63f655e6731c894"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-core-6.3.7-sources.jar",
+          "url": "spring-security-oauth2-core-6.3.7-sources.jar",
+          "size": 99555,
+          "sha512": "dae77931ac5431b7cd2880e8e24b1d391a89f1b246673bc2b9adf19055c2b30f3ad3e0579a837e86dfa5d966908010801255387200a992ce4d1c0e41191bfda8",
+          "sha256": "e6896e68960a64851c624d5ce8e41ffa031d95ffbf8733de2034fdd34eddf4dd",
+          "sha1": "0f8d8bc8c4ae266aaba93711f52525039994469b",
+          "md5": "c576699f590a0355cb7c3b5c4703b3f4"
+        }
+      ]
+    }
+  ]
+}

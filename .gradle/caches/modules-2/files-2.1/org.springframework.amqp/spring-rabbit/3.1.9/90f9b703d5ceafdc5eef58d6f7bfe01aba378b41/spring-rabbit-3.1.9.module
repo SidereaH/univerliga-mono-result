@@ -1,0 +1,446 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.amqp",
+    "module": "spring-rabbit",
+    "version": "3.1.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-amqp",
+          "version": {
+            "requires": "3.1.9"
+          }
+        },
+        {
+          "group": "com.rabbitmq",
+          "module": "amqp-client",
+          "version": {
+            "requires": "5.19.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.12.12"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-3.1.9.jar",
+          "url": "spring-rabbit-3.1.9.jar",
+          "size": 621094,
+          "sha512": "871b84d722997b6be7e8aa28122f18f1e4f8d0b63e6198c7b9c42a91d79d38876126424d35d36d3206b98c61e597e1e6e6a4da210f4b5e42f61c8b126eadbfbb",
+          "sha256": "cb1be9a79f77ceca05ca6a61b3491bbd9fb2c901884269e90e6b8a135e5f981c",
+          "sha1": "3cb05f529f98d278769517cfdb546e4485c46acd",
+          "md5": "dae91840021833e69db99fc143c8f834"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-amqp",
+          "version": {
+            "requires": "3.1.9"
+          }
+        },
+        {
+          "group": "com.rabbitmq",
+          "module": "amqp-client",
+          "version": {
+            "requires": "5.19.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-tx",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.12.12"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-3.1.9.jar",
+          "url": "spring-rabbit-3.1.9.jar",
+          "size": 621094,
+          "sha512": "871b84d722997b6be7e8aa28122f18f1e4f8d0b63e6198c7b9c42a91d79d38876126424d35d36d3206b98c61e597e1e6e6a4da210f4b5e42f61c8b126eadbfbb",
+          "sha256": "cb1be9a79f77ceca05ca6a61b3491bbd9fb2c901884269e90e6b8a135e5f981c",
+          "sha1": "3cb05f529f98d278769517cfdb546e4485c46acd",
+          "md5": "dae91840021833e69db99fc143c8f834"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-3.1.9-javadoc.jar",
+          "url": "spring-rabbit-3.1.9-javadoc.jar",
+          "size": 1132638,
+          "sha512": "2fc92a020fb3f0ee5dbf3383e6e109c6347c415175df5e396992668d5a5627f6b127d9627edf0b8d58f5dcdde754611e159118fc67f8c63bfdb6e1ab153e2299",
+          "sha256": "7ed681a7b8bd1de3a8e848e92f97287d2daec1bd6928d3cb7184db6473e9a73f",
+          "sha1": "9e1d3f392721cde1194471912985f5158327a596",
+          "md5": "710c3a462b0b209394ba4f7993e3dda3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-3.1.9-sources.jar",
+          "url": "spring-rabbit-3.1.9-sources.jar",
+          "size": 440791,
+          "sha512": "7814eca35d8d136cacca6cfbd96c65424911f301586113ab2de50ccfeab51ab888505aec6bdd8835984496a2dec98aa860108b0a72f0c329448ca59ddd6a7d36",
+          "sha256": "1b3b96f6d04a06c6855fd06d6d3ed4347f40cbab9369b5cf6a1d9f9c2efd638f",
+          "sha1": "c7d39a5b18737019e4656fbfe991ec978917b9ff",
+          "md5": "a7c29fb30808af2dc4e8d50d79b1fd47"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-webflux",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents.client5",
+          "module": "httpclient5",
+          "version": {
+            "requires": "5.2.3"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.6.14"
+          }
+        },
+        {
+          "group": "io.projectreactor.netty",
+          "module": "reactor-netty-http",
+          "version": {
+            "requires": "1.1.27"
+          }
+        },
+        {
+          "group": "ch.qos.logback",
+          "module": "logback-classic",
+          "version": {
+            "requires": "1.4.14"
+          }
+        },
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-core",
+          "version": {
+            "requires": "2.21.1"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.12.12"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-tracing",
+          "version": {
+            "requires": "1.2.12"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-commons",
+          "version": {
+            "requires": "3.2.12"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-pool2",
+          "version": {
+            "requires": "2.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactor",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-3.1.9.jar",
+          "url": "spring-rabbit-3.1.9.jar",
+          "size": 621094,
+          "sha512": "871b84d722997b6be7e8aa28122f18f1e4f8d0b63e6198c7b9c42a91d79d38876126424d35d36d3206b98c61e597e1e6e6a4da210f4b5e42f61c8b126eadbfbb",
+          "sha256": "cb1be9a79f77ceca05ca6a61b3491bbd9fb2c901884269e90e6b8a135e5f981c",
+          "sha1": "3cb05f529f98d278769517cfdb546e4485c46acd",
+          "md5": "dae91840021833e69db99fc143c8f834"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-rabbit-optional",
+          "version": "3.1.9"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-webflux",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents.client5",
+          "module": "httpclient5",
+          "version": {
+            "requires": "5.2.3"
+          }
+        },
+        {
+          "group": "io.projectreactor",
+          "module": "reactor-core",
+          "version": {
+            "requires": "3.6.14"
+          }
+        },
+        {
+          "group": "io.projectreactor.netty",
+          "module": "reactor-netty-http",
+          "version": {
+            "requires": "1.1.27"
+          }
+        },
+        {
+          "group": "ch.qos.logback",
+          "module": "logback-classic",
+          "version": {
+            "requires": "1.4.14"
+          }
+        },
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-core",
+          "version": {
+            "requires": "2.21.1"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-core",
+          "version": {
+            "requires": "1.12.12"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-tracing",
+          "version": {
+            "requires": "1.2.12"
+          }
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-commons",
+          "version": {
+            "requires": "3.2.12"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-pool2",
+          "version": {
+            "requires": "2.12.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-reactor",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-3.1.9.jar",
+          "url": "spring-rabbit-3.1.9.jar",
+          "size": 621094,
+          "sha512": "871b84d722997b6be7e8aa28122f18f1e4f8d0b63e6198c7b9c42a91d79d38876126424d35d36d3206b98c61e597e1e6e6a4da210f4b5e42f61c8b126eadbfbb",
+          "sha256": "cb1be9a79f77ceca05ca6a61b3491bbd9fb2c901884269e90e6b8a135e5f981c",
+          "sha1": "3cb05f529f98d278769517cfdb546e4485c46acd",
+          "md5": "dae91840021833e69db99fc143c8f834"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-rabbit-optional",
+          "version": "3.1.9"
+        }
+      ]
+    }
+  ]
+}

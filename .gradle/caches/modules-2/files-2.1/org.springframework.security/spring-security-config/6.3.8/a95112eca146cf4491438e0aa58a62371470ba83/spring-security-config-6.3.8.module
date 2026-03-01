@@ -1,0 +1,187 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-config",
+    "version": "6.3.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.8"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-config-6.3.8.jar",
+          "url": "spring-security-config-6.3.8.jar",
+          "size": 1910624,
+          "sha512": "d0675f28677f68bb2785fe8fa2c57d0bea5c97c6ef3350ffa32934a064bec3ae59d6b22da6124bff5375e179e630be2bf454b989795d4526fc0321152fcc39ef",
+          "sha256": "18c145eba80edfab0dd778a46da3bdfe8e97480916cd80c4fbce0e0651c5f461",
+          "sha1": "709fcb8c1eaf72b0cfa3f220c7e71d9b5c0012c0",
+          "md5": "9de14b76e238a953470e8554b7e8af91"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.8"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-config-6.3.8.jar",
+          "url": "spring-security-config-6.3.8.jar",
+          "size": 1910624,
+          "sha512": "d0675f28677f68bb2785fe8fa2c57d0bea5c97c6ef3350ffa32934a064bec3ae59d6b22da6124bff5375e179e630be2bf454b989795d4526fc0321152fcc39ef",
+          "sha256": "18c145eba80edfab0dd778a46da3bdfe8e97480916cd80c4fbce0e0651c5f461",
+          "sha1": "709fcb8c1eaf72b0cfa3f220c7e71d9b5c0012c0",
+          "md5": "9de14b76e238a953470e8554b7e8af91"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-config-6.3.8-javadoc.jar",
+          "url": "spring-security-config-6.3.8-javadoc.jar",
+          "size": 1124663,
+          "sha512": "c3a8e135d0b57b179a2865e103d98b0abd359682978176d4f0254399737504806b17e7ce122590bc47f446bcc795953d2754f1565836b350a54e0f9762740bce",
+          "sha256": "2f3419156cb581dc2bf3ecce2d6df005cf923c8170ba2ae1fa0c0eff34be4d17",
+          "sha1": "da61d75f34e7f07a9966b10ae974469ef4b137ce",
+          "md5": "4c0ad6c9d02fc47ddeb48fda629ca2b4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-config-6.3.8-sources.jar",
+          "url": "spring-security-config-6.3.8-sources.jar",
+          "size": 1312647,
+          "sha512": "a83f9ec3dae55fe9d44aa53479c18d1f85c72275cc4bc2d5a7ad098d75494f6330f1f239a329c1ea8c29b35c3256afaf0536b480bf8e87be983a8a294fff28d7",
+          "sha256": "2a4c4b1b87af02560332d3b1891fc9a2630de2cc1070908fe5d8935017b99737",
+          "sha1": "e179e33dc8371a355677457b7e0fb04de36671a9",
+          "md5": "e9fbaabf33c785716cbac182f21878d1"
+        },
+        {
+          "name": "spring-security-config-6.3.8-sources.jar",
+          "url": "spring-security-config-6.3.8-sources.jar",
+          "size": 1312647,
+          "sha512": "a83f9ec3dae55fe9d44aa53479c18d1f85c72275cc4bc2d5a7ad098d75494f6330f1f239a329c1ea8c29b35c3256afaf0536b480bf8e87be983a8a294fff28d7",
+          "sha256": "2a4c4b1b87af02560332d3b1891fc9a2630de2cc1070908fe5d8935017b99737",
+          "sha1": "e179e33dc8371a355677457b7e0fb04de36671a9",
+          "md5": "e9fbaabf33c785716cbac182f21878d1"
+        }
+      ]
+    }
+  ]
+}

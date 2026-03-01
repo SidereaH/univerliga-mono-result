@@ -1,0 +1,187 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-config",
+    "version": "6.3.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.7"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-config-6.3.7.jar",
+          "url": "spring-security-config-6.3.7.jar",
+          "size": 1910623,
+          "sha512": "1b36bd45a9d8b3d341facef7b4d654a085c979a8d277feb82f79e9a1ea95a09cd1301f249773168b1b56e787f78bcb8ccd079814c67c7f3cf1e0323c60cc1295",
+          "sha256": "3efbf4438a194cf4658b11e71793c4e1726c98d236862f9f92a24a8d1685bfaf",
+          "sha1": "36b0ac796333513fbeaca80e54191c13998b20b6",
+          "md5": "c8c37a76dc3760f9ee998c7b77a3f6ef"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.7"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-config-6.3.7.jar",
+          "url": "spring-security-config-6.3.7.jar",
+          "size": 1910623,
+          "sha512": "1b36bd45a9d8b3d341facef7b4d654a085c979a8d277feb82f79e9a1ea95a09cd1301f249773168b1b56e787f78bcb8ccd079814c67c7f3cf1e0323c60cc1295",
+          "sha256": "3efbf4438a194cf4658b11e71793c4e1726c98d236862f9f92a24a8d1685bfaf",
+          "sha1": "36b0ac796333513fbeaca80e54191c13998b20b6",
+          "md5": "c8c37a76dc3760f9ee998c7b77a3f6ef"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-config-6.3.7-javadoc.jar",
+          "url": "spring-security-config-6.3.7-javadoc.jar",
+          "size": 1124319,
+          "sha512": "766dd73ced104abc2d380ed6cb55f7bcd90f8a96f52e4cc014f51208fba54d46f6ff9aabb9192b529996bc874baf62488f187be732ac314f3683e8a92dbe5349",
+          "sha256": "b27f936070e397b867b8bdc2984d05e7ba6f33b7b8023c5c24aa9a5a6fa4845c",
+          "sha1": "ce75e03557435c427101674b3d54af7900d3fec7",
+          "md5": "fbed53d1bc0ec0db5fc70b1830635b6a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-config-6.3.7-sources.jar",
+          "url": "spring-security-config-6.3.7-sources.jar",
+          "size": 1312647,
+          "sha512": "2fa1be78585d4fa7cf54d16e1aded5e235550ba166090e8bab82be5215a9688f8dddef19420a0fa555b0747d9fb220aa627b303798f2db79ad55ea496780f1b8",
+          "sha256": "9bf3bab7a636d68e2ef340a4e401317e304a916f4455bf50c7eccbf684e7c984",
+          "sha1": "9808faca4596aed857df9b4db716bfeca00513bd",
+          "md5": "02451b2a0248e62cc01ecd790dd0128b"
+        },
+        {
+          "name": "spring-security-config-6.3.7-sources.jar",
+          "url": "spring-security-config-6.3.7-sources.jar",
+          "size": 1312647,
+          "sha512": "2fa1be78585d4fa7cf54d16e1aded5e235550ba166090e8bab82be5215a9688f8dddef19420a0fa555b0747d9fb220aa627b303798f2db79ad55ea496780f1b8",
+          "sha256": "9bf3bab7a636d68e2ef340a4e401317e304a916f4455bf50c7eccbf684e7c984",
+          "sha1": "9808faca4596aed857df9b4db716bfeca00513bd",
+          "md5": "02451b2a0248e62cc01ecd790dd0128b"
+        }
+      ]
+    }
+  ]
+}

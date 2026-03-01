@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-webmvc",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-expression",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-webmvc-6.1.17.jar",
+          "url": "spring-webmvc-6.1.17.jar",
+          "size": 1049771,
+          "sha512": "23b5aecdf95e423f0502ecfb83adba99ee24f6240e34ddc1bb98fbacc234d94065c46ea3b118439efe3bc891814e88236d8add3f1aa7d509cd5b913244c5ae28",
+          "sha256": "814355e55d37b5a0d0cd96cfac4952a27a96b6915959ccb61abfc0ceb08085e9",
+          "sha1": "6040dca44f51eb8068736f469a8c2c98fcd238e9",
+          "md5": "3963883c7bc88e90712ce6f4b08fe507"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-expression",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-webmvc-6.1.17.jar",
+          "url": "spring-webmvc-6.1.17.jar",
+          "size": 1049771,
+          "sha512": "23b5aecdf95e423f0502ecfb83adba99ee24f6240e34ddc1bb98fbacc234d94065c46ea3b118439efe3bc891814e88236d8add3f1aa7d509cd5b913244c5ae28",
+          "sha256": "814355e55d37b5a0d0cd96cfac4952a27a96b6915959ccb61abfc0ceb08085e9",
+          "sha1": "6040dca44f51eb8068736f469a8c2c98fcd238e9",
+          "md5": "3963883c7bc88e90712ce6f4b08fe507"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-jdbc",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "com.zaxxer",
+          "module": "HikariCP",
+          "version": {
+            "requires": "5.1.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-jdbc",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-3.3.9.jar",
+          "url": "spring-boot-starter-jdbc-3.3.9.jar",
+          "size": 4770,
+          "sha512": "c9688cbbf5147315f3f3352157577de534123d8e17834e8c6f5b5ec5e3fcd5b9678fa3bb86737bcb3535264bf586fbfe531e10767285f395a8550ff2601a13aa",
+          "sha256": "c07b2c765028bf5a8b870d9c2edc321c83ba904408e5dc55eb18fc4bee8351cd",
+          "sha1": "dfe9d0085dd25fe1d18a5ffbc305942edb044194",
+          "md5": "3df39b77e7ba61d9c1be6b613472d1b9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "com.zaxxer",
+          "module": "HikariCP",
+          "version": {
+            "requires": "5.1.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-jdbc",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-3.3.9.jar",
+          "url": "spring-boot-starter-jdbc-3.3.9.jar",
+          "size": 4770,
+          "sha512": "c9688cbbf5147315f3f3352157577de534123d8e17834e8c6f5b5ec5e3fcd5b9678fa3bb86737bcb3535264bf586fbfe531e10767285f395a8550ff2601a13aa",
+          "sha256": "c07b2c765028bf5a8b870d9c2edc321c83ba904408e5dc55eb18fc4bee8351cd",
+          "sha1": "dfe9d0085dd25fe1d18a5ffbc305942edb044194",
+          "md5": "3df39b77e7ba61d9c1be6b613472d1b9"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-3.3.9-javadoc.jar",
+          "url": "spring-boot-starter-jdbc-3.3.9-javadoc.jar",
+          "size": 4770,
+          "sha512": "781d4fa065c01f2aa8c1bf13b26906d8561a31f3ac9320634aec412048cb992edd791d2a68f70268dcfd474596b1b36cce1606788163be1e6f0a56222c5be2ee",
+          "sha256": "4e8fd5c2a96319b2ba16dcc796c2cc63d114b55fef7e9a77bf28bb79c8bed1c5",
+          "sha1": "0d5519eefe1e5f7e6f8bf8685eb01b5df5347205",
+          "md5": "e8eacfe36d57f113827d9ce30c56d01b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-jdbc-3.3.9-sources.jar",
+          "url": "spring-boot-starter-jdbc-3.3.9-sources.jar",
+          "size": 4770,
+          "sha512": "781d4fa065c01f2aa8c1bf13b26906d8561a31f3ac9320634aec412048cb992edd791d2a68f70268dcfd474596b1b36cce1606788163be1e6f0a56222c5be2ee",
+          "sha256": "4e8fd5c2a96319b2ba16dcc796c2cc63d114b55fef7e9a77bf28bb79c8bed1c5",
+          "sha1": "0d5519eefe1e5f7e6f8bf8685eb01b5df5347205",
+          "md5": "e8eacfe36d57f113827d9ce30c56d01b"
+        }
+      ]
+    }
+  ]
+}

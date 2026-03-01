@@ -1,0 +1,136 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-3.3.9.jar",
+          "url": "spring-boot-3.3.9.jar",
+          "size": 1630696,
+          "sha512": "5248a1fa560ba462b5f839671013b6be2c2a83350721e80732812d5c38bbc04a83fcdfaff49bffca256026a14fb013f6257a2aeadd3e1e34a8d8345a9a4fe8d2",
+          "sha256": "6d9372210366b293f213b041e5a7a9d1df1381c648e54d82f2e105c6850d63cb",
+          "sha1": "4b45bffd62ba7604dae62bfb356fe5b7a405d354",
+          "md5": "544d80fa86cc77df802ac88ae54bc501"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-3.3.9.jar",
+          "url": "spring-boot-3.3.9.jar",
+          "size": 1630696,
+          "sha512": "5248a1fa560ba462b5f839671013b6be2c2a83350721e80732812d5c38bbc04a83fcdfaff49bffca256026a14fb013f6257a2aeadd3e1e34a8d8345a9a4fe8d2",
+          "sha256": "6d9372210366b293f213b041e5a7a9d1df1381c648e54d82f2e105c6850d63cb",
+          "sha1": "4b45bffd62ba7604dae62bfb356fe5b7a405d354",
+          "md5": "544d80fa86cc77df802ac88ae54bc501"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-3.3.9-javadoc.jar",
+          "url": "spring-boot-3.3.9-javadoc.jar",
+          "size": 2326317,
+          "sha512": "8692b176133d3e62fd07fe82b1c023440ef1bf0d709ff63214ee3cde0625e07ab47e89b0d71a3294844fc8364d555daa22eadc50a951d217208afd892cca55ab",
+          "sha256": "c057284341e5bb4ce55137063ba9c51f03691773d363cf798534d3099dcdfcd7",
+          "sha1": "79651425008b90a5f6c034ad9a6111a3ec2bd41d",
+          "md5": "3a130abb208257af858b2b3061f5650b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-3.3.9-sources.jar",
+          "url": "spring-boot-3.3.9-sources.jar",
+          "size": 1117613,
+          "sha512": "72c15c22601a3c557b6efc793ac91cb711fdb49ef9a45380dec2766a22b3a6fe76592d758614aa44dc695264db65e6620fbcd9a84034c259bc695375cd4c0212",
+          "sha256": "2eba6317cfbc0914a638acf31efa46b6b1b0a6269c304a876d613550895467e5",
+          "sha1": "4911470fbb39a783db288c8fa2bb5907635e6436",
+          "md5": "1ace195c455ccb460892f3fecd99f8e4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+services:
+  keycloak-db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: keycloak
+      POSTGRES_USER: keycloak
+      POSTGRES_PASSWORD: keycloak
+    ports:
+      - "5433:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U keycloak -d keycloak"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - keycloak_db_data:/var/lib/postgresql/data
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.1
+    command: ["start-dev", "--import-realm"]
+    environment:
+      KC_DB: postgres
+      KC_DB_URL_HOST: keycloak-db
+      KC_DB_URL_DATABASE: keycloak
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: keycloak
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+      KC_HOSTNAME_STRICT: "false"
+      KC_HOSTNAME_STRICT_HTTPS: "false"
+    ports:
+      - "8081:8080"
+    depends_on:
+      keycloak-db:
+        condition: service_healthy
+    volumes:
+      - ./infra/keycloak/realm-export.json:/opt/keycloak/data/import/realm-export.json:ro
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "check_port_connectivity"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  crm-db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: univerliga_crm
+      POSTGRES_USER: crm
+      POSTGRES_PASSWORD: crm
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U crm -d univerliga_crm"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - crm_db_data:/var/lib/postgresql/data
+
+  feedback-db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: feedback_db
+      POSTGRES_USER: feedback_user
+      POSTGRES_PASSWORD: feedback_pass
+    ports:
+      - "5434:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U feedback_user -d feedback_db"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - feedback_db_data:/var/lib/postgresql/data
+
+  analytics-db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: analytics
+      POSTGRES_USER: analytics
+      POSTGRES_PASSWORD: analytics
+    ports:
+      - "5435:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U analytics -d analytics"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - analytics_db_data:/var/lib/postgresql/data
+
+  provisioning-db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: provisioning
+      POSTGRES_USER: provisioning
+      POSTGRES_PASSWORD: provisioning
+    ports:
+      - "5436:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U provisioning -d provisioning"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - provisioning_db_data:/var/lib/postgresql/data
+
+  crm-service:
+    build:
+      context: ./univerliga-crm
+      dockerfile: Dockerfile
+    environment:
+      DB_URL: jdbc:postgresql://crm-db:5432/univerliga_crm
+      DB_USERNAME: crm
+      DB_PASSWORD: crm
+      RABBITMQ_HOST: rabbitmq
+      RABBITMQ_PORT: 5672
+      RABBITMQ_USERNAME: guest
+      RABBITMQ_PASSWORD: guest
+      KEYCLOAK_JWK_SET_URI: http://keycloak:8080/realms/univerliga/protocol/openid-connect/certs
+    ports:
+      - "8082:8080"
+    depends_on:
+      crm-db:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      keycloak:
+        condition: service_started
+
+  feedback-service:
+    build:
+      context: ./univerliga-feedback
+      dockerfile: Dockerfile
+    environment:
+      FEEDBACK_DB_URL: jdbc:postgresql://feedback-db:5432/feedback_db
+      FEEDBACK_DB_USER: feedback_user
+      FEEDBACK_DB_PASSWORD: feedback_pass
+      KEYCLOAK_ISSUER_URI: http://keycloak:8080/realms/univerliga
+      APP_MODE: prod
+    ports:
+      - "8083:8080"
+    depends_on:
+      feedback-db:
+        condition: service_healthy
+      keycloak:
+        condition: service_started
+
+  analytics-service:
+    build:
+      context: ./analytics-service-liga
+      dockerfile: Dockerfile
+    environment:
+      DB_URL: jdbc:postgresql://analytics-db:5432/analytics
+      DB_USER: analytics
+      DB_PASSWORD: analytics
+      KEYCLOAK_ISSUER_URI: http://keycloak:8080/realms/univerliga
+      PROVISIONING_MODE: readmodel
+      ANALYTICS_FEATURE_NETWORK: "false"
+    ports:
+      - "8084:8080"
+    depends_on:
+      analytics-db:
+        condition: service_healthy
+      keycloak:
+        condition: service_started
+
+  identity-provisioning:
+    build:
+      context: ./univerliga-identity-provisioning
+      dockerfile: Dockerfile
+    environment:
+      APP_VERSION: 0.1.0
+      PROVISIONING_MODE: broker
+      DB_URL: jdbc:postgresql://provisioning-db:5432/provisioning
+      DB_USER: provisioning
+      DB_PASS: provisioning
+      RABBIT_HOST: rabbitmq
+      RABBIT_PORT: 5672
+      RABBIT_USER: guest
+      RABBIT_PASS: guest
+      KEYCLOAK_URL: http://keycloak:8080
+      KEYCLOAK_ISSUER_URI: http://keycloak:8080/realms/univerliga
+      KEYCLOAK_REALM: univerliga
+      KEYCLOAK_CLIENT_ID: univerliga-provisioning
+      KEYCLOAK_CLIENT_SECRET: provisioning-secret
+    ports:
+      - "8085:8080"
+    depends_on:
+      provisioning-db:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      keycloak:
+        condition: service_started
+
+  gateway:
+    build:
+      context: ./RosDonosGateway
+      dockerfile: Dockerfile
+    environment:
+      GATEWAY_MODE: real
+      GATEWAY_JWT_ISSUER_URI: http://keycloak:8080/realms/univerliga
+      GATEWAY_AUTH_TOKEN_URL: http://keycloak:8080/realms/univerliga/protocol/openid-connect/token
+      GATEWAY_AUTH_CLIENT_ID: univerliga-gateway
+      GATEWAY_AUTH_CLIENT_SECRET: gateway-secret
+      CRM_BASE_URL: http://crm-service:8080
+      FEEDBACK_BASE_URL: http://feedback-service:8080
+      REPORTING_BASE_URL: http://analytics-service:8080
+      ANALYTICS_BASE_URL: http://analytics-service:8080
+    ports:
+      - "8080:8080"
+    depends_on:
+      keycloak:
+        condition: service_started
+      crm-service:
+        condition: service_started
+      feedback-service:
+        condition: service_started
+      analytics-service:
+        condition: service_started
+
+volumes:
+  keycloak_db_data:
+  crm_db_data:
+  feedback_db_data:
+  analytics_db_data:
+  provisioning_db_data:

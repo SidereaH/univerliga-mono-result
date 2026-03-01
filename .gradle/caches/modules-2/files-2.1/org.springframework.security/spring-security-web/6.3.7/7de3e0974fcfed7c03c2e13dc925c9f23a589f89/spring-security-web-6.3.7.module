@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-web",
+    "version": "6.3.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.7"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-expression",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-web-6.3.7.jar",
+          "url": "spring-security-web-6.3.7.jar",
+          "size": 822518,
+          "sha512": "60f05572e12dca972c02902126db7b4e6b62a24a9a0139bf87910d71165a754523db4c3726874f0a5348c15f7b3c1d9e54e2bdfd2d0fc45dfcb909b2c8fd9344",
+          "sha256": "a8223f7725361d0dae87c5cbf7f7f342f402f5ff7120b042ed94b329021aa705",
+          "sha1": "e64d2022c7b039134c01ac036390501e14fc8b85",
+          "md5": "9708c47aeb59ad9effcfc5823c19bd33"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.7"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-expression",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-web-6.3.7.jar",
+          "url": "spring-security-web-6.3.7.jar",
+          "size": 822518,
+          "sha512": "60f05572e12dca972c02902126db7b4e6b62a24a9a0139bf87910d71165a754523db4c3726874f0a5348c15f7b3c1d9e54e2bdfd2d0fc45dfcb909b2c8fd9344",
+          "sha256": "a8223f7725361d0dae87c5cbf7f7f342f402f5ff7120b042ed94b329021aa705",
+          "sha1": "e64d2022c7b039134c01ac036390501e14fc8b85",
+          "md5": "9708c47aeb59ad9effcfc5823c19bd33"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-web-6.3.7-javadoc.jar",
+          "url": "spring-security-web-6.3.7-javadoc.jar",
+          "size": 1867761,
+          "sha512": "efd47bbd77e0256ca3be5b098c318baad7405bfc208ce734561004c08aa80d0906d2b1aa5636016ee959111527dcd0455999849f577a897a0f3344f46233f347",
+          "sha256": "a2f7e1d81f9c75e1eaa87996425ab2aedc2a24eb397429b2fbb133de1593373b",
+          "sha1": "b2037a4c8ed29b0bc629bf49a18f48e57291c010",
+          "md5": "0d1ce059da21e889efd804f66cbf6f72"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-web-6.3.7-sources.jar",
+          "url": "spring-security-web-6.3.7-sources.jar",
+          "size": 673686,
+          "sha512": "1771f549df147a63baa94f89cc7da8c3142b966c4a7f13e64446db95fd2e022ff42480673a054e787241e51c8239f7c8535de1086e19e9af3b41cf4322127305",
+          "sha256": "0901800ea4a710ae1e7799dee7b580c572c81665461223e6b4f39fdfb6132545",
+          "sha1": "cd90e0fc3d5a55270c0b2d5b71a2b7425fe6e3f0",
+          "md5": "50f7cecdaf29a3ff8290caaf8445ff64"
+        }
+      ]
+    }
+  ]
+}

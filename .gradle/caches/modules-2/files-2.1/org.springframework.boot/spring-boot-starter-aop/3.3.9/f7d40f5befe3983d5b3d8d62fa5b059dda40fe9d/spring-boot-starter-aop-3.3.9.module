@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-aop",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.aspectj",
+          "module": "aspectjweaver",
+          "version": {
+            "requires": "1.9.22.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-aop-3.3.9.jar",
+          "url": "spring-boot-starter-aop-3.3.9.jar",
+          "size": 4770,
+          "sha512": "bf53b9f5a17ad6038717873a0694ef9b723c61932345aaae0eabce007360319228a8f614aeee28051bfa442ec504576ed6f40435683e6ab138716939bea03911",
+          "sha256": "3910bf0ccc9e4674ca8ec64c6ea53b24ad6f12a7e1692c10b2ce3746670fe781",
+          "sha1": "814057be90f82e2c52282edf38314d7a8d3b007a",
+          "md5": "36e17ead0290f9680f7b49bafcb909a5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.aspectj",
+          "module": "aspectjweaver",
+          "version": {
+            "requires": "1.9.22.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-aop-3.3.9.jar",
+          "url": "spring-boot-starter-aop-3.3.9.jar",
+          "size": 4770,
+          "sha512": "bf53b9f5a17ad6038717873a0694ef9b723c61932345aaae0eabce007360319228a8f614aeee28051bfa442ec504576ed6f40435683e6ab138716939bea03911",
+          "sha256": "3910bf0ccc9e4674ca8ec64c6ea53b24ad6f12a7e1692c10b2ce3746670fe781",
+          "sha1": "814057be90f82e2c52282edf38314d7a8d3b007a",
+          "md5": "36e17ead0290f9680f7b49bafcb909a5"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-aop-3.3.9-javadoc.jar",
+          "url": "spring-boot-starter-aop-3.3.9-javadoc.jar",
+          "size": 4770,
+          "sha512": "62761bc754ac4a9d210e5b7a22c98e4ab715b541c2828f46129ecea92b5382af4c07b7a19046ed7de976c62a9d76390cd8cf0e6090cfb347fb21823511c22e95",
+          "sha256": "ba2bf7c30ab44fdacdaee893b6cc7a06906028cee04031af572a07c7ddef06f6",
+          "sha1": "f84d17224618d460032592c292311bc5c10f3c7e",
+          "md5": "45a89022e6f6a9cdc9cd9d12d32a7dd8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-aop-3.3.9-sources.jar",
+          "url": "spring-boot-starter-aop-3.3.9-sources.jar",
+          "size": 4770,
+          "sha512": "6c2f03e79fa136c693be352800ca8129994b4bdcd0b5b77d137ee8883ff38aef86f3a849e7be35479372062ff17056bbc55aeb47b9d491f02d7ac63b834e107c",
+          "sha256": "48ecddceb1fd5682dc4bb918781188cbb60bb7802edb9de9586eb3a4a36cfe6c",
+          "sha1": "775d0f6b5e17b4875832b1350ed9fb5d4d21ac49",
+          "md5": "8ed6e607bf96298e945abe5e14275d0b"
+        }
+      ]
+    }
+  ]
+}

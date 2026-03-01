@@ -1,0 +1,234 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.amqp",
+    "module": "spring-rabbit-test",
+    "version": "3.1.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-rabbit",
+          "version": {
+            "requires": "3.1.7"
+          }
+        },
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-rabbit-junit",
+          "version": {
+            "requires": "3.1.7"
+          }
+        },
+        {
+          "group": "org.hamcrest",
+          "module": "hamcrest-library",
+          "version": {
+            "requires": "2.2"
+          }
+        },
+        {
+          "group": "org.hamcrest",
+          "module": "hamcrest-core",
+          "version": {
+            "requires": "2.2"
+          }
+        },
+        {
+          "group": "org.mockito",
+          "module": "mockito-core",
+          "version": {
+            "requires": "5.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-test-3.1.7.jar",
+          "url": "spring-rabbit-test-3.1.7.jar",
+          "size": 27095,
+          "sha512": "6407c2b3f154ac60e7fe0db6162c2c55d8a142f0f585da743ffffe13e9c3997ae2657a401c372f2447795ecf39d75339d9e3f98c4c7c382570a190cc6b5f1241",
+          "sha256": "26c1085375c5c0aad3de0f7a5f9e0bbc490ca8b47fcbab7e4c6d4d90b32a8016",
+          "sha1": "ad3aaf2012ef5bd66b350dab73962c5fa69db5e5",
+          "md5": "033434e7fb8b82f605d63d4bc4372a48"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-rabbit",
+          "version": {
+            "requires": "3.1.7"
+          }
+        },
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-rabbit-junit",
+          "version": {
+            "requires": "3.1.7"
+          }
+        },
+        {
+          "group": "org.hamcrest",
+          "module": "hamcrest-library",
+          "version": {
+            "requires": "2.2"
+          }
+        },
+        {
+          "group": "org.hamcrest",
+          "module": "hamcrest-core",
+          "version": {
+            "requires": "2.2"
+          }
+        },
+        {
+          "group": "org.mockito",
+          "module": "mockito-core",
+          "version": {
+            "requires": "5.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-test-3.1.7.jar",
+          "url": "spring-rabbit-test-3.1.7.jar",
+          "size": 27095,
+          "sha512": "6407c2b3f154ac60e7fe0db6162c2c55d8a142f0f585da743ffffe13e9c3997ae2657a401c372f2447795ecf39d75339d9e3f98c4c7c382570a190cc6b5f1241",
+          "sha256": "26c1085375c5c0aad3de0f7a5f9e0bbc490ca8b47fcbab7e4c6d4d90b32a8016",
+          "sha1": "ad3aaf2012ef5bd66b350dab73962c5fa69db5e5",
+          "md5": "033434e7fb8b82f605d63d4bc4372a48"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-test-3.1.7-javadoc.jar",
+          "url": "spring-rabbit-test-3.1.7-javadoc.jar",
+          "size": 129805,
+          "sha512": "2ed1f38fb3b13b6b775fb0c41c2b17754c4c8ea32995f47ca3b74fbc2a4e57ce2a87d422c36dc98d5795e3ffe4f3a33fa61631a5ac9a304985606b0fb280e729",
+          "sha256": "79a5031b477e21b8b74d43c4586ccb7b5608fd5d6fd9f9d1aea69d2945fc72be",
+          "sha1": "d8dbd28adec20cc9862ea4181f924bfe9223b391",
+          "md5": "edb3818b36975f88db44fa9c6ddc78d7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-test-3.1.7-sources.jar",
+          "url": "spring-rabbit-test-3.1.7-sources.jar",
+          "size": 16649,
+          "sha512": "4b3f84abd7ee1dd125d10f625b51f62d1e2279dda9d11f1d8ad7b5ae61504f2d312c45f6a7f0e8080fb24e1fea3e694e4e45e607ab60ac11ee23e0f53701f75e",
+          "sha256": "079f791a1e824f873d01eba37bcca710e999c560c52f9257a26768a04811df8f",
+          "sha1": "3b24201fd89e114322e6f6914b46bd3382c207e2",
+          "md5": "75b1799a18a746e4e5503138cc6f1c5b"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-test-3.1.7.jar",
+          "url": "spring-rabbit-test-3.1.7.jar",
+          "size": 27095,
+          "sha512": "6407c2b3f154ac60e7fe0db6162c2c55d8a142f0f585da743ffffe13e9c3997ae2657a401c372f2447795ecf39d75339d9e3f98c4c7c382570a190cc6b5f1241",
+          "sha256": "26c1085375c5c0aad3de0f7a5f9e0bbc490ca8b47fcbab7e4c6d4d90b32a8016",
+          "sha1": "ad3aaf2012ef5bd66b350dab73962c5fa69db5e5",
+          "md5": "033434e7fb8b82f605d63d4bc4372a48"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-rabbit-test-optional",
+          "version": "3.1.7"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-test-3.1.7.jar",
+          "url": "spring-rabbit-test-3.1.7.jar",
+          "size": 27095,
+          "sha512": "6407c2b3f154ac60e7fe0db6162c2c55d8a142f0f585da743ffffe13e9c3997ae2657a401c372f2447795ecf39d75339d9e3f98c4c7c382570a190cc6b5f1241",
+          "sha256": "26c1085375c5c0aad3de0f7a5f9e0bbc490ca8b47fcbab7e4c6d4d90b32a8016",
+          "sha1": "ad3aaf2012ef5bd66b350dab73962c5fa69db5e5",
+          "md5": "033434e7fb8b82f605d63d4bc4372a48"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-rabbit-test-optional",
+          "version": "3.1.7"
+        }
+      ]
+    }
+  ]
+}

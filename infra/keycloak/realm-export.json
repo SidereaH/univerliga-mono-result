@@ -1,0 +1,105 @@
+{
+  "realm": "univerliga",
+  "enabled": true,
+  "sslRequired": "none",
+  "roles": {
+    "realm": [
+      { "name": "ROLE_ADMIN" },
+      { "name": "ROLE_MANAGER" },
+      { "name": "ROLE_HR" },
+      { "name": "ROLE_EMPLOYEE" }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "univerliga-gateway",
+      "name": "univerliga-gateway",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "gateway-secret",
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": false,
+      "standardFlowEnabled": false
+    },
+    {
+      "clientId": "univerliga-crm",
+      "name": "univerliga-crm",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "univerliga-crm-secret",
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": false,
+      "standardFlowEnabled": false
+    },
+    {
+      "clientId": "univerliga-feedback",
+      "name": "univerliga-feedback",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "feedback-secret",
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": false,
+      "standardFlowEnabled": false
+    },
+    {
+      "clientId": "univerliga-analytics",
+      "name": "univerliga-analytics",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "univerliga-analytics-secret",
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": false,
+      "standardFlowEnabled": false
+    },
+    {
+      "clientId": "univerliga-provisioning",
+      "name": "univerliga-provisioning",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "provisioning-secret",
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": true,
+      "standardFlowEnabled": false,
+      "fullScopeAllowed": false
+    }
+  ],
+  "users": [
+    {
+      "username": "admin",
+      "enabled": true,
+      "credentials": [{ "type": "password", "value": "admin", "temporary": false }],
+      "realmRoles": ["ROLE_ADMIN"]
+    },
+    {
+      "username": "manager",
+      "enabled": true,
+      "credentials": [{ "type": "password", "value": "manager", "temporary": false }],
+      "realmRoles": ["ROLE_MANAGER"]
+    },
+    {
+      "username": "hr",
+      "enabled": true,
+      "credentials": [{ "type": "password", "value": "hr", "temporary": false }],
+      "realmRoles": ["ROLE_HR"]
+    },
+    {
+      "username": "employee",
+      "enabled": true,
+      "credentials": [{ "type": "password", "value": "employee", "temporary": false }],
+      "realmRoles": ["ROLE_EMPLOYEE"]
+    },
+    {
+      "username": "service-account-univerliga-provisioning",
+      "enabled": true,
+      "serviceAccountClientId": "univerliga-provisioning",
+      "clientRoles": {
+        "realm-management": ["manage-users", "query-users", "view-users", "view-realm"]
+      }
+    }
+  ]
+}

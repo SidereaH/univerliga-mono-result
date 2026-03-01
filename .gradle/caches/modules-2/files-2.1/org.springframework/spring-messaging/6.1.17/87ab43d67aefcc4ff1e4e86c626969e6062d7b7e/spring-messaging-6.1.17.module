@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-messaging",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-messaging-6.1.17.jar",
+          "url": "spring-messaging-6.1.17.jar",
+          "size": 616688,
+          "sha512": "93fb57186e82d273b5d8546949d88eb0bb3e26c3abb5271794c304648f072ca61a86532c3a1ec0f64f7b0abdfca3c3edb1395495fceeaaa0ff4fe94a31ff9216",
+          "sha256": "da2fbf0bae2d38834dc54e351d10c07ce27b204a81a6d9e1176e869d4639d2ae",
+          "sha1": "a44e5e28872ae772ebb13d638c1c5cd728f3f456",
+          "md5": "936b21dae41d297b09c4564cb5583b25"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-messaging-6.1.17.jar",
+          "url": "spring-messaging-6.1.17.jar",
+          "size": 616688,
+          "sha512": "93fb57186e82d273b5d8546949d88eb0bb3e26c3abb5271794c304648f072ca61a86532c3a1ec0f64f7b0abdfca3c3edb1395495fceeaaa0ff4fe94a31ff9216",
+          "sha256": "da2fbf0bae2d38834dc54e351d10c07ce27b204a81a6d9e1176e869d4639d2ae",
+          "sha1": "a44e5e28872ae772ebb13d638c1c5cd728f3f456",
+          "md5": "936b21dae41d297b09c4564cb5583b25"
+        }
+      ]
+    }
+  ]
+}

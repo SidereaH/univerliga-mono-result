@@ -1,0 +1,78 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-aspects",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.aspectj",
+          "module": "aspectjweaver",
+          "version": {
+            "requires": "1.9.22.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-aspects-6.1.17.jar",
+          "url": "spring-aspects-6.1.17.jar",
+          "size": 49658,
+          "sha512": "094c176ef88c4195c2be78a61a874e8d52e748f7af8a08301a575b0fa0203f05cde2b10b856158fadffc8a55b8b8fb7cfd76d1af2d6ba345764557d3f07bc5d7",
+          "sha256": "887b7f14a43117e1d76eb0486b9a4dc6d4fb05b270965ea5b0d6340d3b7b6a7f",
+          "sha1": "2e6c522c3d3d30ff47d214d46c0d1d637b3438e1",
+          "md5": "15d8f4bc8e9e1c4ff9639d36b07d3d34"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.aspectj",
+          "module": "aspectjweaver",
+          "version": {
+            "requires": "1.9.22.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-aspects-6.1.17.jar",
+          "url": "spring-aspects-6.1.17.jar",
+          "size": 49658,
+          "sha512": "094c176ef88c4195c2be78a61a874e8d52e748f7af8a08301a575b0fa0203f05cde2b10b856158fadffc8a55b8b8fb7cfd76d1af2d6ba345764557d3f07bc5d7",
+          "sha256": "887b7f14a43117e1d76eb0486b9a4dc6d4fb05b270965ea5b0d6340d3b7b6a7f",
+          "sha1": "2e6c522c3d3d30ff47d214d46c0d1d637b3438e1",
+          "md5": "15d8f4bc8e9e1c4ff9639d36b07d3d34"
+        }
+      ]
+    }
+  ]
+}

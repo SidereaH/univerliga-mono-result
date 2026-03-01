@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-aop",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-aop-6.1.17.jar",
+          "url": "spring-aop-6.1.17.jar",
+          "size": 418857,
+          "sha512": "27d1f0ede4a92243fe4b59f9ef07cfd3d21614c62329d6eeb4ac3664b577153f0c52d0805d76f2e18ece69a4ceb5e82390518a06578b80ad2e893e79eb4f842d",
+          "sha256": "c7f9dd372dfccfc846be8e544709b85d47a047a1066169ff24dec8fad080f0c6",
+          "sha1": "5527dac248d07c4bedbed9820414b40cb48f9f0b",
+          "md5": "fb4ad416c09a96ce737563cc373d01a7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-aop-6.1.17.jar",
+          "url": "spring-aop-6.1.17.jar",
+          "size": 418857,
+          "sha512": "27d1f0ede4a92243fe4b59f9ef07cfd3d21614c62329d6eeb4ac3664b577153f0c52d0805d76f2e18ece69a4ceb5e82390518a06578b80ad2e893e79eb4f842d",
+          "sha256": "c7f9dd372dfccfc846be8e544709b85d47a047a1066169ff24dec8fad080f0c6",
+          "sha1": "5527dac248d07c4bedbed9820414b40cb48f9f0b",
+          "md5": "fb4ad416c09a96ce737563cc373d01a7"
+        }
+      ]
+    }
+  ]
+}

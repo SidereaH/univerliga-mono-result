@@ -1,0 +1,436 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.amqp",
+    "module": "spring-amqp",
+    "version": "3.1.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework.retry",
+          "module": "spring-retry",
+          "version": {
+            "requires": "2.0.11"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-amqp-3.1.9.jar",
+          "url": "spring-amqp-3.1.9.jar",
+          "size": 159569,
+          "sha512": "19c6fb2c5fb9e0b1594183708b2842c85ce1f1a27b6054a9520d359b07b689e9e2e93ee87326abae49f7b87abddf25a7eb7d7ee34e0b7d14d34b1ba9d7c2124d",
+          "sha256": "0748481bf628e8c70cda9b334433b8d628547b708d5d376f782ef1aeea041e04",
+          "sha1": "c86d449a0dd7e4c09dab3dab5d1ca4b40a1accef",
+          "md5": "3133f4330b229a75cab53cc04c5fb153"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework.retry",
+          "module": "spring-retry",
+          "version": {
+            "requires": "2.0.11"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-amqp-3.1.9.jar",
+          "url": "spring-amqp-3.1.9.jar",
+          "size": 159569,
+          "sha512": "19c6fb2c5fb9e0b1594183708b2842c85ce1f1a27b6054a9520d359b07b689e9e2e93ee87326abae49f7b87abddf25a7eb7d7ee34e0b7d14d34b1ba9d7c2124d",
+          "sha256": "0748481bf628e8c70cda9b334433b8d628547b708d5d376f782ef1aeea041e04",
+          "sha1": "c86d449a0dd7e4c09dab3dab5d1ca4b40a1accef",
+          "md5": "3133f4330b229a75cab53cc04c5fb153"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-amqp-3.1.9-javadoc.jar",
+          "url": "spring-amqp-3.1.9-javadoc.jar",
+          "size": 545121,
+          "sha512": "b2dbae5ef5199c4e443f13ccc240671ffdf68316579a1c0d8d2b3a3d82eb3502ad5e55f9b604d8acc5f6d9a7797b79dbccd56fa7e21428526139a6d1526bba1c",
+          "sha256": "917183b3b7647e7d4f9fe8bebf6c44f42c26f69a0ecdf35b8c249c9e9b783961",
+          "sha1": "e400ff46a1f109fb744dfc560dc4bec4f51a2191",
+          "md5": "5239b35909b2a17fb9867c676b7bad2f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-amqp-3.1.9-sources.jar",
+          "url": "spring-amqp-3.1.9-sources.jar",
+          "size": 140627,
+          "sha512": "bc32bf66e05d4b13883c48510c6a27d8b3a1a2c7739863be79c67535812a9655ee3a9ebab3716a665b41071f33e4fb2696fcbf985d7009469abe437520fc8d76",
+          "sha256": "2ea185892e62eb93c429bf3363afb37e17d17b6d142427b796eb60f03d3029bd",
+          "sha1": "635b87f7f18817a351a64fb05e4a36d2b061a100",
+          "md5": "b214feb13cbbe6b1d51aa8ebe2220a1e"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-oxm",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.dataformat",
+          "module": "jackson-dataformat-xml",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-parameter-names",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.15.4"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-commons",
+          "version": {
+            "requires": "3.2.12"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            },
+            {
+              "group": "io.micrometer",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-amqp-3.1.9.jar",
+          "url": "spring-amqp-3.1.9.jar",
+          "size": 159569,
+          "sha512": "19c6fb2c5fb9e0b1594183708b2842c85ce1f1a27b6054a9520d359b07b689e9e2e93ee87326abae49f7b87abddf25a7eb7d7ee34e0b7d14d34b1ba9d7c2124d",
+          "sha256": "0748481bf628e8c70cda9b334433b8d628547b708d5d376f782ef1aeea041e04",
+          "sha1": "c86d449a0dd7e4c09dab3dab5d1ca4b40a1accef",
+          "md5": "3133f4330b229a75cab53cc04c5fb153"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-amqp-optional",
+          "version": "3.1.9"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-oxm",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-core",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-annotations",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.dataformat",
+          "module": "jackson-dataformat-xml",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jdk8",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-parameter-names",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-joda",
+          "version": {
+            "requires": "2.15.4"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.15.4"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.springframework.data",
+          "module": "spring-data-commons",
+          "version": {
+            "requires": "3.2.12"
+          },
+          "excludes": [
+            {
+              "group": "org.springframework",
+              "module": "*"
+            },
+            {
+              "group": "io.micrometer",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.jayway.jsonpath",
+          "module": "json-path",
+          "version": {
+            "requires": "2.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-amqp-3.1.9.jar",
+          "url": "spring-amqp-3.1.9.jar",
+          "size": 159569,
+          "sha512": "19c6fb2c5fb9e0b1594183708b2842c85ce1f1a27b6054a9520d359b07b689e9e2e93ee87326abae49f7b87abddf25a7eb7d7ee34e0b7d14d34b1ba9d7c2124d",
+          "sha256": "0748481bf628e8c70cda9b334433b8d628547b708d5d376f782ef1aeea041e04",
+          "sha1": "c86d449a0dd7e4c09dab3dab5d1ca4b40a1accef",
+          "md5": "3133f4330b229a75cab53cc04c5fb153"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-amqp-optional",
+          "version": "3.1.9"
+        }
+      ]
+    }
+  ]
+}

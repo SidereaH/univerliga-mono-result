@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-actuator",
+    "version": "3.3.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.8"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-actuator-autoconfigure",
+          "version": {
+            "requires": "3.3.8"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.13.10"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-jakarta9",
+          "version": {
+            "requires": "1.13.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-actuator-3.3.8.jar",
+          "url": "spring-boot-starter-actuator-3.3.8.jar",
+          "size": 4806,
+          "sha512": "f5558c9503c00045583aaf1936740993191d948ce12a73faa2e03bbf058a8118a75cb4fc16d234578a8ea23d5eb9322040373cac434411c098b1823f19413eed",
+          "sha256": "4cfe12c7d08b4ea13709ec3fecca5376cfe8bec99294382830cb9266b0d88aae",
+          "sha1": "29441e6a0f903e9668f21a5aaafb8de7ed814eb2",
+          "md5": "6899e049674ce87629338bbaa29e4d53"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.8"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-actuator-autoconfigure",
+          "version": {
+            "requires": "3.3.8"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.13.10"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-jakarta9",
+          "version": {
+            "requires": "1.13.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-actuator-3.3.8.jar",
+          "url": "spring-boot-starter-actuator-3.3.8.jar",
+          "size": 4806,
+          "sha512": "f5558c9503c00045583aaf1936740993191d948ce12a73faa2e03bbf058a8118a75cb4fc16d234578a8ea23d5eb9322040373cac434411c098b1823f19413eed",
+          "sha256": "4cfe12c7d08b4ea13709ec3fecca5376cfe8bec99294382830cb9266b0d88aae",
+          "sha1": "29441e6a0f903e9668f21a5aaafb8de7ed814eb2",
+          "md5": "6899e049674ce87629338bbaa29e4d53"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-actuator-3.3.8-javadoc.jar",
+          "url": "spring-boot-starter-actuator-3.3.8-javadoc.jar",
+          "size": 4806,
+          "sha512": "b2e944bca06714e60d6b164eb58aba6e1b1759ea71c51047035c07cbdbdb0948ec23d0ced67a7bdcaec6d6e019a5d6c35c86011800d9303e17310f38427f0e81",
+          "sha256": "d6fd1c0c86e5ea401af380de83aada2bafbdb172a20f45230955afbcb8b8ef7e",
+          "sha1": "89f66b98e6989d10bb95e8a08598c5190d004885",
+          "md5": "212c967ff551c3e434389f002159c533"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-actuator-3.3.8-sources.jar",
+          "url": "spring-boot-starter-actuator-3.3.8-sources.jar",
+          "size": 4806,
+          "sha512": "b2e944bca06714e60d6b164eb58aba6e1b1759ea71c51047035c07cbdbdb0948ec23d0ced67a7bdcaec6d6e019a5d6c35c86011800d9303e17310f38427f0e81",
+          "sha256": "d6fd1c0c86e5ea401af380de83aada2bafbdb172a20f45230955afbcb8b8ef7e",
+          "sha1": "89f66b98e6989d10bb95e8a08598c5190d004885",
+          "md5": "212c967ff551c3e434389f002159c533"
+        }
+      ]
+    }
+  ]
+}

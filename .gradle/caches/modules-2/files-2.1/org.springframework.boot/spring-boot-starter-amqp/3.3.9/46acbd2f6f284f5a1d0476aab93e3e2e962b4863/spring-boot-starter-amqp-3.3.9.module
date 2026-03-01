@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-amqp",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-rabbit",
+          "version": {
+            "requires": "3.1.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-amqp-3.3.9.jar",
+          "url": "spring-boot-starter-amqp-3.3.9.jar",
+          "size": 4753,
+          "sha512": "7c3aed0c6610bfc553ce634dd64e7d1b4caf91182743ea16cc9cf9e3066cf49cca92edccb00b7cb9069a812477b96435da158f0fbf6b5b0357f6a8e2170b1d06",
+          "sha256": "cd0b8630d1cde09c7af028446db9b3ea13bc3ded3f306c414f998e9bab80c0d9",
+          "sha1": "a72321dec26b1c718b53e2839bc4378906c41ea7",
+          "md5": "2c5be5c61b508764716b7311c37d62d2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-messaging",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework.amqp",
+          "module": "spring-rabbit",
+          "version": {
+            "requires": "3.1.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-amqp-3.3.9.jar",
+          "url": "spring-boot-starter-amqp-3.3.9.jar",
+          "size": 4753,
+          "sha512": "7c3aed0c6610bfc553ce634dd64e7d1b4caf91182743ea16cc9cf9e3066cf49cca92edccb00b7cb9069a812477b96435da158f0fbf6b5b0357f6a8e2170b1d06",
+          "sha256": "cd0b8630d1cde09c7af028446db9b3ea13bc3ded3f306c414f998e9bab80c0d9",
+          "sha1": "a72321dec26b1c718b53e2839bc4378906c41ea7",
+          "md5": "2c5be5c61b508764716b7311c37d62d2"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-amqp-3.3.9-javadoc.jar",
+          "url": "spring-boot-starter-amqp-3.3.9-javadoc.jar",
+          "size": 4753,
+          "sha512": "7c3aed0c6610bfc553ce634dd64e7d1b4caf91182743ea16cc9cf9e3066cf49cca92edccb00b7cb9069a812477b96435da158f0fbf6b5b0357f6a8e2170b1d06",
+          "sha256": "cd0b8630d1cde09c7af028446db9b3ea13bc3ded3f306c414f998e9bab80c0d9",
+          "sha1": "a72321dec26b1c718b53e2839bc4378906c41ea7",
+          "md5": "2c5be5c61b508764716b7311c37d62d2"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-amqp-3.3.9-sources.jar",
+          "url": "spring-boot-starter-amqp-3.3.9-sources.jar",
+          "size": 4753,
+          "sha512": "7c3aed0c6610bfc553ce634dd64e7d1b4caf91182743ea16cc9cf9e3066cf49cca92edccb00b7cb9069a812477b96435da158f0fbf6b5b0357f6a8e2170b1d06",
+          "sha256": "cd0b8630d1cde09c7af028446db9b3ea13bc3ded3f306c414f998e9bab80c0d9",
+          "sha1": "a72321dec26b1c718b53e2839bc4378906c41ea7",
+          "md5": "2c5be5c61b508764716b7311c37d62d2"
+        }
+      ]
+    }
+  ]
+}

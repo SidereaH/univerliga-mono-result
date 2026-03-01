@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: univerliga-feedback-service
+  datasource:
+    url: ${FEEDBACK_DB_URL:jdbc:postgresql://localhost:5432/feedback_db}
+    username: ${FEEDBACK_DB_USER:feedback_user}
+    password: ${FEEDBACK_DB_PASSWORD:feedback_pass}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${KEYCLOAK_ISSUER_URI:http://localhost:8081/realms/univerliga}
+
+app:
+  mode: ${APP_MODE:dev}
+  version: 0.1.0
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

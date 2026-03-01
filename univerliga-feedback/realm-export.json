@@ -1,0 +1,61 @@
+{
+  "realm": "univerliga",
+  "enabled": true,
+  "sslRequired": "none",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "clients": [
+    {
+      "clientId": "univerliga-feedback",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "feedback-secret",
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "serviceAccountsEnabled": false,
+      "redirectUris": ["*"]
+    }
+  ],
+  "roles": {
+    "realm": [
+      {"name": "ROLE_ADMIN"},
+      {"name": "ROLE_MANAGER"},
+      {"name": "ROLE_HR"},
+      {"name": "ROLE_EMPLOYEE"}
+    ]
+  },
+  "users": [
+    {
+      "username": "admin",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [{"type": "password", "value": "admin", "temporary": false}],
+      "realmRoles": ["ROLE_ADMIN"]
+    },
+    {
+      "username": "manager",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [{"type": "password", "value": "manager", "temporary": false}],
+      "realmRoles": ["ROLE_MANAGER"]
+    },
+    {
+      "username": "hr",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [{"type": "password", "value": "hr", "temporary": false}],
+      "realmRoles": ["ROLE_HR"]
+    },
+    {
+      "username": "employee",
+      "enabled": true,
+      "emailVerified": true,
+      "credentials": [{"type": "password", "value": "employee", "temporary": false}],
+      "realmRoles": ["ROLE_EMPLOYEE"]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-gradle-plugin",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "spring-boot-gradle-plugin-3.3.9.jar",
+          "url": "spring-boot-gradle-plugin-3.3.9.jar",
+          "size": 146721,
+          "sha512": "a5a86e7de4d96f8aa8ab521fdffc49d628ff9d3d63369854ab0f47f2679d59f63b86d2e17f83736828821e38cd83997ca0de75dda667c9361a6d898c32e224f7",
+          "sha256": "2f309e2186f65e6be9ab8ba35f0f374e41d8ec9bdac3ea8e4ed3a7a85ad3fa45",
+          "sha1": "7c52670cede3298a2f848a9bd1d6577d2eb35122",
+          "md5": "ecf8d11ced431fbe162fe7f11ceabc2d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.plugin.api-version": "7.5",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-buildpack-platform",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-loader-tools",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "io.spring.gradle",
+          "module": "dependency-management-plugin",
+          "version": {
+            "requires": "1.1.7"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.25.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.0.23"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-gradle-plugin-3.3.9.jar",
+          "url": "spring-boot-gradle-plugin-3.3.9.jar",
+          "size": 146721,
+          "sha512": "a5a86e7de4d96f8aa8ab521fdffc49d628ff9d3d63369854ab0f47f2679d59f63b86d2e17f83736828821e38cd83997ca0de75dda667c9361a6d898c32e224f7",
+          "sha256": "2f309e2186f65e6be9ab8ba35f0f374e41d8ec9bdac3ea8e4ed3a7a85ad3fa45",
+          "sha1": "7c52670cede3298a2f848a9bd1d6577d2eb35122",
+          "md5": "ecf8d11ced431fbe162fe7f11ceabc2d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-gradle-plugin-3.3.9-javadoc.jar",
+          "url": "spring-boot-gradle-plugin-3.3.9-javadoc.jar",
+          "size": 322661,
+          "sha512": "fb0bffd3fd8a1cfb4cfad5b1a9c6bbc76b6f51155afa24f71f64cb94893e10708c5e72742009b7f845d8feb555671239017c85958f75a2b6cd1eea4a876d3a15",
+          "sha256": "b05305de7c0876b468e21cb6a55fea1e43e49764d08dac65ada729eb5beed105",
+          "sha1": "65b20e34ed5bdcd63a3a636379cbb12de6a0a5fe",
+          "md5": "ad00cb6308c277e2049f9ded50abbbed"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-gradle-plugin-3.3.9-sources.jar",
+          "url": "spring-boot-gradle-plugin-3.3.9-sources.jar",
+          "size": 83476,
+          "sha512": "b9758b35198f6df834d4d760b5626ce46e13917c40fdd53861f4b9573b7a6a8df440b512f9e0974dd617fa2dcf41063b10861f99f691b18d927e8ab4bae86fbd",
+          "sha256": "c6a067d7dd193cec07b9e840147bcb64b23ac4081f0363068f9ff0225c5ada00",
+          "sha1": "68c4457927bd4b8669589eb7c73ab2a53934a3fa",
+          "md5": "a0730da9bbf651aece78aa65dae5a11d"
+        }
+      ]
+    },
+    {
+      "name": "modernGradleRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.plugin.api-version": "8.7",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-buildpack-platform",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-loader-tools",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "io.spring.gradle",
+          "module": "dependency-management-plugin",
+          "version": {
+            "requires": "1.1.7"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.25.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-gradle-plugin-3.3.9.jar",
+          "url": "spring-boot-gradle-plugin-3.3.9.jar",
+          "size": 146721,
+          "sha512": "a5a86e7de4d96f8aa8ab521fdffc49d628ff9d3d63369854ab0f47f2679d59f63b86d2e17f83736828821e38cd83997ca0de75dda667c9361a6d898c32e224f7",
+          "sha256": "2f309e2186f65e6be9ab8ba35f0f374e41d8ec9bdac3ea8e4ed3a7a85ad3fa45",
+          "sha1": "7c52670cede3298a2f848a9bd1d6577d2eb35122",
+          "md5": "ecf8d11ced431fbe162fe7f11ceabc2d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-logging",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ch.qos.logback",
+          "module": "logback-classic",
+          "version": {
+            "requires": "1.5.16"
+          }
+        },
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-to-slf4j",
+          "version": {
+            "requires": "2.23.1"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "jul-to-slf4j",
+          "version": {
+            "requires": "2.0.16"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-logging-3.3.9.jar",
+          "url": "spring-boot-starter-logging-3.3.9.jar",
+          "size": 4761,
+          "sha512": "14a6ca789e1dc890941531583506d4f76625c21f9fdc5518b92d265d64be27740e686af380ec807d316d56d28a5d8fe4a8463b99f18e832d107bb25ec1d19673",
+          "sha256": "e825891b5587759c09fa25ccbbb6184944b26556f6523ed4d416c31b6f89fa80",
+          "sha1": "ed39245ca4d5dd79f849034f6c8a75cb931eee32",
+          "md5": "f5181fefea31f407ac2aeea80b245c49"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "ch.qos.logback",
+          "module": "logback-classic",
+          "version": {
+            "requires": "1.5.16"
+          }
+        },
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-to-slf4j",
+          "version": {
+            "requires": "2.23.1"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "jul-to-slf4j",
+          "version": {
+            "requires": "2.0.16"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-logging-3.3.9.jar",
+          "url": "spring-boot-starter-logging-3.3.9.jar",
+          "size": 4761,
+          "sha512": "14a6ca789e1dc890941531583506d4f76625c21f9fdc5518b92d265d64be27740e686af380ec807d316d56d28a5d8fe4a8463b99f18e832d107bb25ec1d19673",
+          "sha256": "e825891b5587759c09fa25ccbbb6184944b26556f6523ed4d416c31b6f89fa80",
+          "sha1": "ed39245ca4d5dd79f849034f6c8a75cb931eee32",
+          "md5": "f5181fefea31f407ac2aeea80b245c49"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-logging-3.3.9-javadoc.jar",
+          "url": "spring-boot-starter-logging-3.3.9-javadoc.jar",
+          "size": 4761,
+          "sha512": "bb24749598061bd7ecd6cb2f754552ce3e03f8fac593cb7dbabe19fb944f14390800e05ef0e731ae5efb7fca3ad9aad342b46446500da6fcf789a5c089d0cbc4",
+          "sha256": "0ea1032892e17d5cc9b15d7bff21e452f70c30a92307c481c48ba6fa8744b4fd",
+          "sha1": "9d74691576aa0ffa7c3159d924081febab03a0a8",
+          "md5": "d76cce6e0dbb2856540094e1dc2fd374"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-logging-3.3.9-sources.jar",
+          "url": "spring-boot-starter-logging-3.3.9-sources.jar",
+          "size": 4761,
+          "sha512": "bb24749598061bd7ecd6cb2f754552ce3e03f8fac593cb7dbabe19fb944f14390800e05ef0e731ae5efb7fca3ad9aad342b46446500da6fcf789a5c089d0cbc4",
+          "sha256": "0ea1032892e17d5cc9b15d7bff21e452f70c30a92307c481c48ba6fa8744b4fd",
+          "sha1": "9d74691576aa0ffa7c3159d924081febab03a0a8",
+          "md5": "d76cce6e0dbb2856540094e1dc2fd374"
+        }
+      ]
+    }
+  ]
+}

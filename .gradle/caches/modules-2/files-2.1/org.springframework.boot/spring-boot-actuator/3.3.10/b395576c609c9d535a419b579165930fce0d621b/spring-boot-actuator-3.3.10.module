@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-actuator",
+    "version": "3.3.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-actuator-3.3.10.jar",
+          "url": "spring-boot-actuator-3.3.10.jar",
+          "size": 676864,
+          "sha512": "8fdbb6b3006809fd060f67e00f3fb568553bf343c11412cab618316a9e4b374309a7b79c2c1b16e1311d37739e2c16aa6fc44c46ae8f57c09e66340e10fd1cd4",
+          "sha256": "24d0bb56a4a189c30384254a7ca73a2ab7668a4699d3e2c9c75a1804b22bddb4",
+          "sha1": "0b0e4c15a922886f3abfff0b241a170762e781e5",
+          "md5": "ea881c4079340ffcbd82b11e98728042"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-actuator-3.3.10.jar",
+          "url": "spring-boot-actuator-3.3.10.jar",
+          "size": 676864,
+          "sha512": "8fdbb6b3006809fd060f67e00f3fb568553bf343c11412cab618316a9e4b374309a7b79c2c1b16e1311d37739e2c16aa6fc44c46ae8f57c09e66340e10fd1cd4",
+          "sha256": "24d0bb56a4a189c30384254a7ca73a2ab7668a4699d3e2c9c75a1804b22bddb4",
+          "sha1": "0b0e4c15a922886f3abfff0b241a170762e781e5",
+          "md5": "ea881c4079340ffcbd82b11e98728042"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-actuator-3.3.10-javadoc.jar",
+          "url": "spring-boot-actuator-3.3.10-javadoc.jar",
+          "size": 1473914,
+          "sha512": "9a45c77b1a09e21c2f55e808a41530fcf8575d9b1cbfeb99551e1a1238383d63fea00593a9d3fd2932c438b1e31bd5837762f90a8384ada238f66a4718639c0b",
+          "sha256": "e005dd5a6f8887d581247339c566db5139eed372cb5a2ef67ef538af87b39b22",
+          "sha1": "e9785d9971ad550fb533cd4e0fa7ee789888eec4",
+          "md5": "d18678247fe4a6fc5721d034bd222c43"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-actuator-3.3.10-sources.jar",
+          "url": "spring-boot-actuator-3.3.10-sources.jar",
+          "size": 459105,
+          "sha512": "d3784bf674b66adeede7a31e6c0d19d31d90686627838249911dc9ee04b70f80982c38d670b8f45dc4611ce7067852aeaf9da35e24dfccb6e30332ff15546c4f",
+          "sha256": "f842768083e244dcc05f62fb506b223d8c5cbfc58e8fb5ec1c8295895a5e6bca",
+          "sha1": "f30a65be43a4ca252480c26f9ce8e7bcae864520",
+          "md5": "adf61fa7f2d20c1e60cc416a5dae4c56"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-tx",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-tx-6.1.17.jar",
+          "url": "spring-tx-6.1.17.jar",
+          "size": 282242,
+          "sha512": "a728a1803b7c0f1da8157530a9f3a6a751435a9d01d1fc10da195f5c239d354e7e75788d52a4bf5ecb89794d1f4d1dbaaace0ebcc94e0617462bfedb779fc0fa",
+          "sha256": "de3cdb4fc5d0e30270503cec3e718b4a219fd0eae71ddbd44cb8a9e2b382d337",
+          "sha1": "426ccf29cede22f3f89a059868c3183037136d3f",
+          "md5": "fa2b0239d6220e1d2df61731b0b11cc9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-tx-6.1.17.jar",
+          "url": "spring-tx-6.1.17.jar",
+          "size": 282242,
+          "sha512": "a728a1803b7c0f1da8157530a9f3a6a751435a9d01d1fc10da195f5c239d354e7e75788d52a4bf5ecb89794d1f4d1dbaaace0ebcc94e0617462bfedb779fc0fa",
+          "sha256": "de3cdb4fc5d0e30270503cec3e718b4a219fd0eae71ddbd44cb8a9e2b382d337",
+          "sha1": "426ccf29cede22f3f89a059868c3183037136d3f",
+          "md5": "fa2b0239d6220e1d2df61731b0b11cc9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+Ты — senior Java/Spring архитектор. Сгенерируй полностью рабочий production-grade проект микросервиса "univerliga-feedback-service" (Feedback/Survey) на Java 21 + Spring Boot 3.3+.
+Цель: сбор структурированной обратной связи “сотрудник → сотрудник” ОБЯЗАТЕЛЬНО привязанной к контексту (эпизод/задача/полугодие), с полярными тегами (POSITIVE/NEGATIVE), жесткими лимитами/антиспамом, анонимностью (автор хранится технически), и подготовкой данных под аналитику.
+
+Сервис должен быть полностью функционирующим: REST API, БД, миграции, security, swagger, корректные JSON контракты, мок-данные/seed.
+Keycloak — реальный (поднимается в docker-compose и используется для JWT), остальное можно автономно.
+
+────────────────────────────────────────────────────────
+СТЕК
+────────────────────────────────────────────────────────
+- Java 21
+- Spring Boot 3.3+
+- Spring Web (MVC)
+- Spring Security OAuth2 Resource Server (JWT)
+- springdoc-openapi-starter-webmvc-ui
+- Lombok
+- Validation (jakarta)
+- Actuator
+- Spring Data JPA + PostgreSQL
+- Flyway migrations
+- (опционально) Spring Retry (для будущей интеграции)
+- Сборка: Maven
+
+────────────────────────────────────────────────────────
+DOCKER-COMPOSE
+────────────────────────────────────────────────────────
+Подними:
+1) postgres (feedback-db)
+2) keycloak + postgres (можно общий postgres, но проще раздельно)
+3) feedback-service
+
+Keycloak:
+- realm: univerliga
+- client: univerliga-feedback (confidential или public — выбери confidential)
+- роли realm:
+  ROLE_ADMIN, ROLE_MANAGER, ROLE_HR, ROLE_EMPLOYEE
+- пользователи:
+  admin/admin -> ROLE_ADMIN
+  manager/manager -> ROLE_MANAGER
+  hr/hr -> ROLE_HR
+  employee/employee -> ROLE_EMPLOYEE
+- direct access grants включить для тестов (token endpoint)
+- В realm-export.json обязательно установить sslRequired="none" (чтобы можно было тестить по http в dev).
+
+Feedback-service:
+- env vars:
+  FEEDBACK_DB_URL, FEEDBACK_DB_USER, FEEDBACK_DB_PASSWORD
+  KEYCLOAK_ISSUER_URI (например http://keycloak:8080/realms/univerliga)
+  APP_MODE=dev|prod (влияет только на seed)
+- expose порт 8080 (или 8082)
+
+────────────────────────────────────────────────────────
+SECURITY
+────────────────────────────────────────────────────────
+- /actuator/** и /swagger-ui/** и /v3/api-docs/** без токена
+- Все /api/v1/** требуют JWT
+- Role-based access:
+  - EMPLOYEE:
+    - может POST /api/v1/feedback (создать отзыв)
+    - может PUT /api/v1/feedback/{reviewId} (обновить только СВОЙ отзыв)
+    - может GET /api/v1/feedback/my
+    - может GET /api/v1/feedback/inbox (только отзывы, где target = он)
+    - НЕ может /api/v1/feedback/raw
+    - НЕ может управлять категориями
+  - MANAGER:
+    - может GET /api/v1/feedback/inbox (расширенно: по team scope; для MVP можно без строгого scoping, но endpoint должен существовать)
+    - НЕ может видеть authorPersonId (анонимность)
+    - НЕ может /raw
+  - HR:
+    - может /api/v1/feedback/raw (видит authorPersonId)
+    - может управлять категориями/подкатегориями (если реализовано)
+  - ADMIN:
+    - все, включая raw и управление справочниками
+- JWT mapping: realm roles -> Spring authorities ROLE_*
+
+CURRENT USER:
+- Из JWT достань:
+  - username (preferred_username)
+  - roles
+  - personId:
+    - если есть user attribute/claim "personId", используй его
+    - иначе в DEV режиме можно маппить: admin->p_admin, manager->p_manager, hr->p_hr, employee->p_employee
+  - teamId/departmentId можно опционально (если есть claims) — в MVP можно не использовать строго.
+
+────────────────────────────────────────────────────────
+API RESPONSE CONTRACT (НЕ МЕНЯТЬ)
+────────────────────────────────────────────────────────
+Base path: /api/v1
+Content-Type: application/json; charset=utf-8
+
+Успех envelope:
+{
+  "data": <payload>,
+  "meta": { "requestId": "...", "timestamp": "ISO-8601", "version": "v1" }
+}
+
+Ошибка:
+{
+  "error": {
+    "code": "STRING_CODE",
+    "message": "Human readable",
+    "details": [ { "field": "optional", "issue": "optional", "existingReviewId": "optional" } ],
+    "requestId": "..."
+  }
+}
+
+Корреляция:
+- принимать X-Request-Id, если нет — генерить UUID
+- возвращать X-Request-Id + включать в meta/error
+
+Общий ControllerAdvice для 400/401/403/404/409/500.
+
+────────────────────────────────────────────────────────
+DOMAIN REQUIREMENTS (КРИТИЧНО)
+────────────────────────────────────────────────────────
+1) Контекст обязателен:
+- review всегда содержит:
+  contextType: TASK|EPISODE|HALF_YEAR_REVIEW
+  contextRef: string (id задачи/эпизода/периода)
+2) Полярные теги:
+- Subcategory имеет polarity: POSITIVE|NEGATIVE
+- Category — просто группировка подкатегорий
+3) Лимиты/антиспам (обязательно):
+- уникальность review: (authorPersonId, targetPersonId, contextType, contextRef)
+- при повторе создать НЕЛЬЗЯ:
+  -> вернуть 409 CONFLICT
+  -> error.code = DUPLICATE_REVIEW
+  -> error.details включает existingReviewId
+4) Анонимность (обязательно):
+- authorPersonId хранится в БД всегда
+- во всех "обычных" ответах НЕ возвращать authorPersonId
+- возвращать visibility: { authorHidden: true }
+- authorPersonId возвращается ТОЛЬКО в raw endpoints (ADMIN/HR)
+5) Теги 1..3:
+- tagIds в create/update: 1..3
+- все tagIds должны существовать и быть active=true
+6) Обновление отзыва:
+- update разрешен только автору (или ADMIN/HR)
+- нельзя менять targetPersonId/contextType/contextRef (immutable)
+- можно менять rating/sentiment/comment/tagIds
+7) Sentiment:
+- хранить sentiment как POSITIVE|NEGATIVE
+- если sentiment не задан в запросе:
+  - при наличии rating: rating>=4 -> POSITIVE, rating<=2 -> NEGATIVE, иначе VALIDATION_ERROR (в MVP требуем явный sentiment или rating в крайних зонах)
+  - иначе если теги все POSITIVE -> POSITIVE, все NEGATIVE -> NEGATIVE, смешанные -> VALIDATION_ERROR
+(в README опиши правило)
+
+────────────────────────────────────────────────────────
+DATA MODEL (JPA + Flyway)
+────────────────────────────────────────────────────────
+Таблицы:
+1) categories
+- id (varchar pk)
+- name
+- active (bool)
+- created_at, updated_at
+
+2) subcategories
+- id (varchar pk)
+- category_id (fk)
+- name
+- polarity (enum POSITIVE|NEGATIVE)
+- active (bool)
+- created_at, updated_at
+
+3) reviews
+- id (varchar pk, например "rev_"+uuid)
+- created_at, updated_at
+- author_person_id (varchar, not null)
+- target_person_id (varchar, not null)
+- context_type (enum)
+- context_ref (varchar, not null)
+- sentiment (enum)
+- rating (int nullable)
+- comment (varchar(2000) nullable)
+- deleted (bool default false) (soft delete optional)
+
+4) review_tags (many-to-many)
+- review_id (fk)
+- subcategory_id (fk)
+
+UNIQUE INDEX:
+- unique(author_person_id, target_person_id, context_type, context_ref) WHERE deleted=false
+
+────────────────────────────────────────────────────────
+ENDPOINTS (РЕАЛИЗОВАТЬ ВСЕ, С ПОЛНЫМИ JSON СХЕМАМИ)
+────────────────────────────────────────────────────────
+
+0) SYSTEM
+GET /api/v1/system/version
+Response data:
+{ "name":"univerliga-feedback-service","version":"0.1.0","mode":"dev|prod" }
+
+1) CATEGORIES (общедоступно всем ролям, но изменение только HR/ADMIN)
+GET /api/v1/feedback/categories
+Response data:
+{
+  "items":[
+    {
+      "id":"cat_communication",
+      "name":"Коммуникация",
+      "active": true,
+      "subcategories":[
+        { "id":"sub_communication_good","name":"Доброжелательная коммуникация","polarity":"POSITIVE","active":true },
+        { "id":"sub_rude","name":"Грубость","polarity":"NEGATIVE","active":true }
+      ]
+    }
+  ]
+}
+
+(Опционально но желательно для полноты MVP справочника)
+POST /api/v1/feedback/categories (HR/ADMIN)
+Body:
+{ "id":"cat_new","name":"...", "active":true }
+Response data: category
+
+POST /api/v1/feedback/categories/{categoryId}/subcategories (HR/ADMIN)
+Body:
+{ "id":"sub_new","name":"...", "polarity":"POSITIVE|NEGATIVE", "active":true }
+Response data: subcategory
+
+PATCH /api/v1/feedback/subcategories/{subcategoryId} (HR/ADMIN)
+Body:
+{ "name":"optional", "active":"optional" }
+Response data: subcategory
+
+2) CREATE REVIEW
+POST /api/v1/feedback
+Roles: EMPLOYEE/MANAGER/HR/ADMIN
+Body (CreateReviewRequest):
+{
+  "targetPersonId":"p_11",
+  "contextType":"TASK|EPISODE|HALF_YEAR_REVIEW",
+  "contextRef":"task_1",
+  "rating": 1-5 (optional),
+  "sentiment":"POSITIVE|NEGATIVE" (optional),
+  "tagIds":["sub_1","sub_2"],   // 1..3
+  "comment":"string optional max 2000"
+}
+Response data (ReviewResponse, без author):
+{
+  "id":"rev_1",
+  "createdAt":"ISO-8601",
+  "updatedAt":"ISO-8601",
+  "targetPersonId":"p_11",
+  "contextType":"TASK",
+  "contextRef":"task_1",
+  "sentiment":"POSITIVE",
+  "rating":5,
+  "tagIds":["sub_communication_good"],
+  "comment":"...",
+  "visibility": { "authorHidden": true }
+}
+
+Если дубль по уникальности -> 409:
+{
+  "error": {
+    "code":"DUPLICATE_REVIEW",
+    "message":"Review already exists for this context",
+    "details":[{ "field":"contextRef", "issue":"duplicate", "existingReviewId":"rev_1" }],
+    "requestId":"..."
+  }
+}
+
+3) UPDATE REVIEW (immutable target/context)
+PUT /api/v1/feedback/{reviewId}
+Roles: EMPLOYEE/MANAGER/HR/ADMIN
+Правила:
+- EMPLOYEE/MANAGER может обновлять только свой reviewId
+- HR/ADMIN может обновлять любой
+Body:
+{
+  "rating": 1-5 (optional),
+  "sentiment":"POSITIVE|NEGATIVE" (optional),
+  "tagIds":["sub_1"], // 1..3
+  "comment":"optional max 2000"
+}
+Response data: ReviewResponse (как выше)
+
+4) MY REVIEWS (авторский список)
+GET /api/v1/feedback/my?contextType=&contextRef=&page=1&size=20
+Roles: EMPLOYEE/MANAGER/HR/ADMIN
+Response data:
+{
+  "items":[
+    {
+      "id":"rev_1",
+      "createdAt":"ISO",
+      "updatedAt":"ISO",
+      "targetPersonId":"p_11",
+      "contextType":"TASK",
+      "contextRef":"task_1",
+      "sentiment":"POSITIVE",
+      "rating":5,
+      "tagIds":["sub_communication_good"],
+      "comment":"...",
+      "visibility": { "authorHidden": true }
+    }
+  ],
+  "page": { "page":1,"size":20,"totalItems":50,"totalPages":3 }
+}
+
+5) INBOX (как target; без author)
+GET /api/v1/feedback/inbox?contextType=&contextRef=&targetPersonId=&page=1&size=20
+- EMPLOYEE: targetPersonId игнорировать, всегда target=self
+- MANAGER: может указывать targetPersonId или получать по team (для MVP допускается без строгой проверки team, но оставить TODO)
+- HR/ADMIN: можно фильтровать по targetPersonId
+Response data: items (ReviewInboxItem) БЕЗ authorPersonId:
+{
+  "items":[
+    {
+      "id":"rev_2",
+      "createdAt":"ISO",
+      "updatedAt":"ISO",
+      "targetPersonId":"p_11",
+      "contextType":"TASK",
+      "contextRef":"task_1",
+      "sentiment":"NEGATIVE",
+      "rating":2,
+      "tagIds":["sub_deadlines_fail"],
+      "comment":"...",
+      "visibility": { "authorHidden": true }
+    }
+  ],
+  "page": { ... }
+}
+
+6) RAW REVIEWS (только HR/ADMIN, включает authorPersonId)
+GET /api/v1/feedback/raw?contextType=&contextRef=&targetPersonId=&authorPersonId=&page=1&size=20
+Roles: HR/ADMIN only
+Response data:
+{
+  "items":[
+    {
+      "id":"rev_2",
+      "createdAt":"ISO",
+      "updatedAt":"ISO",
+      "authorPersonId":"p_99",
+      "targetPersonId":"p_11",
+      "contextType":"TASK",
+      "contextRef":"task_1",
+      "sentiment":"NEGATIVE",
+      "rating":2,
+      "tagIds":["sub_deadlines_fail"],
+      "comment":"..."
+    }
+  ],
+  "page": { ... }
+}
+
+(Опционально)
+DELETE /api/v1/feedback/{reviewId} (soft delete)
+Roles: ADMIN/HR (или author+admin)
+Response data: { "deleted": true }
+
+────────────────────────────────────────────────────────
+MOCK/SEED DATA (ОБЯЗАТЕЛЬНО)
+────────────────────────────────────────────────────────
+При APP_MODE=dev:
+- seed категорий/подкатегорий:
+  минимум 3 категории и 8-12 подкатегорий, с polarity (POS/NEG), все id уникальны.
+- seed reviews:
+  минимум 50 reviews, с разными contextType/contextRef (например task_1..task_10, episode_1..episode_5, h1_2026)
+  авторы и цели разные (p_1..p_10), чтобы работали пагинация и фильтры
+- ВНИМАНИЕ: authorPersonId хранится, но не отдается в обычных endpoints
+
+────────────────────────────────────────────────────────
+OPENAPI / SWAGGER
+────────────────────────────────────────────────────────
+- Полная документация всех endpoints:
+  - описания
+  - схемы DTO
+  - enum значения
+  - примеры request/response
+  - коды ответов (200/201/400/401/403/404/409/500)
+- Swagger UI доступен без токена.
+
+────────────────────────────────────────────────────────
+КОД-СТРУКТУРА
+────────────────────────────────────────────────────────
+package: com.univerliga.feedback
+- controller/*
+- dto/*
+- service/*
+- repository/*
+- model/* (entities + enums)
+- security/* (jwt roles converter, current user resolver)
+- error/* (ApiException, ApiError, Advice)
+- util/* (request id filter, pagination)
+- config/* (RestClient builder, app props)
+- seed/* (CommandLineRunner seed for dev)
+
+────────────────────────────────────────────────────────
+КАЧЕСТВО / ПРОД ГОТОВНОСТЬ
+────────────────────────────────────────────────────────
+- Таймауты для HTTP клиентов (если есть), но можно без внешних интеграций
+- Логи с requestId в MDC
+- Actuator health
+- Адекватные HTTP статусы
+- Конфиги через env vars
+- Минимальные тесты:
+  - duplicate review returns 409
+  - employee cannot call /raw (403)
+  - create review stores author but response hides it
+
+────────────────────────────────────────────────────────
+README.md (ОБЯЗАТЕЛЬНО)
+────────────────────────────────────────────────────────
+- docker compose up --build
+- как получить токен (password grant) для admin/manager/hr/employee
+- curl примеры для всех endpoints
+- пояснение: уникальность (author,target,contextType,contextRef), анонимность, polarity tags, sentiment logic
+
+Сгенерируй полный проект: pom.xml, docker-compose.yml, realm-export.json, application.yml, Flyway migrations, весь код и README.
+Убедись что сервис компилируется и запускается, swagger отображает все схемы, и можно реально получить токен и дергать API.

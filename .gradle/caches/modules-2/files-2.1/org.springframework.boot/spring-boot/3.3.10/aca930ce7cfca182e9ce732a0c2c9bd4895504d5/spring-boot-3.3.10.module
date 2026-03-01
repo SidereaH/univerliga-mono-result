@@ -1,0 +1,136 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot",
+    "version": "3.3.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.18"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-3.3.10.jar",
+          "url": "spring-boot-3.3.10.jar",
+          "size": 1631142,
+          "sha512": "030576271e22351542be7dbb701bf2a01cf8847130d7d5ac9e8a7dd54afb1842badffcaa20d1845ff1965204b3b2b7b309e2612a772717c20b23549e8eea22df",
+          "sha256": "56722c962e583f759d88dc16c42fba5b42737ea897a9bac1aea9d44eda70f9b8",
+          "sha1": "0da636e238cd92067da52c7e26ad71a0834cad19",
+          "md5": "5a14cdca2b01e4f0a451de297af89577"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-context",
+          "version": {
+            "requires": "6.1.18"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-3.3.10.jar",
+          "url": "spring-boot-3.3.10.jar",
+          "size": 1631142,
+          "sha512": "030576271e22351542be7dbb701bf2a01cf8847130d7d5ac9e8a7dd54afb1842badffcaa20d1845ff1965204b3b2b7b309e2612a772717c20b23549e8eea22df",
+          "sha256": "56722c962e583f759d88dc16c42fba5b42737ea897a9bac1aea9d44eda70f9b8",
+          "sha1": "0da636e238cd92067da52c7e26ad71a0834cad19",
+          "md5": "5a14cdca2b01e4f0a451de297af89577"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-3.3.10-javadoc.jar",
+          "url": "spring-boot-3.3.10-javadoc.jar",
+          "size": 2326689,
+          "sha512": "51007e4c4ea4b74a1064f2e4e274dfdce259d5d8823fe10454966026ed22767afbd64c62340b32edae406c4cdf1254d33e9963619532cb7d07a104741d071337",
+          "sha256": "d6e8032f310abd4203cea6e66d3d0e4b85971e62e2416482f0f33e0345489a99",
+          "sha1": "e6aba6b844934489304237f8e45a7c72b9edb143",
+          "md5": "a99e2732803fd4e281541c303739826a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-3.3.10-sources.jar",
+          "url": "spring-boot-3.3.10-sources.jar",
+          "size": 1117637,
+          "sha512": "66726dae03e3ec0613a2f45b58ffb24a0f191320344529f1e35586e6ce879ebe0a6aec4809257cf60ef3427ba30ac5cfe6f7bb8f785011f209ef5cb7d2646d2c",
+          "sha256": "713fc9cb30902414cef71825113efab62c40e3d97b8a8391f168fde613843b06",
+          "sha1": "bfc2d2b43cef3ed476aadff0fc2d284d30d94da5",
+          "md5": "6f5d2ee0a30085a8d21e322b2e394857"
+        }
+      ]
+    }
+  ]
+}

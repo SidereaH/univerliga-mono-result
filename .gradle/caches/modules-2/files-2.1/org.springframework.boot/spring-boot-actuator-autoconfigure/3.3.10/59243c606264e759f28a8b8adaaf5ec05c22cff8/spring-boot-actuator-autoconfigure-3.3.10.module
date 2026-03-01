@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-actuator-autoconfigure",
+    "version": "3.3.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-actuator",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "3.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-3.3.10.jar",
+          "url": "spring-boot-actuator-autoconfigure-3.3.10.jar",
+          "size": 779511,
+          "sha512": "0d39b4a53023b3858093d2595328fced0277843e198cdd0cdd115d5f938d6a84b1ba296087a408ef5bb608aa3d467d099a6918013ad326328cd67bdc723c42fc",
+          "sha256": "667200eb373272ef790435fc91afab0a5b8c23f8cde61ab84834739ae6b8ee33",
+          "sha1": "5c250ae3e334ec7c518cfec0504fced199a1781e",
+          "md5": "7be71ccab4607b5d3ebd23c1e1147ea5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.17.3"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.datatype",
+          "module": "jackson-datatype-jsr310",
+          "version": {
+            "requires": "2.17.3"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-actuator",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "3.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-3.3.10.jar",
+          "url": "spring-boot-actuator-autoconfigure-3.3.10.jar",
+          "size": 779511,
+          "sha512": "0d39b4a53023b3858093d2595328fced0277843e198cdd0cdd115d5f938d6a84b1ba296087a408ef5bb608aa3d467d099a6918013ad326328cd67bdc723c42fc",
+          "sha256": "667200eb373272ef790435fc91afab0a5b8c23f8cde61ab84834739ae6b8ee33",
+          "sha1": "5c250ae3e334ec7c518cfec0504fced199a1781e",
+          "md5": "7be71ccab4607b5d3ebd23c1e1147ea5"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-3.3.10-javadoc.jar",
+          "url": "spring-boot-actuator-autoconfigure-3.3.10-javadoc.jar",
+          "size": 1358338,
+          "sha512": "1b10e28cba8f1d0221b0d7ed99c8d45cc18c54686e49f3c94cbe67f8ba0030ac6e9316120bf8b8bb4ed9d548f4980a66f74da2b16c9fca4e891b6b939712c1c5",
+          "sha256": "ecc18e49e5829dfd51e7830228d711e5919ece58e2b34670b5320af7621100ea",
+          "sha1": "6c8baeae64577e1a851fde7f0a7332f5cddac271",
+          "md5": "a181648aae7840a4b1603e09c96be7b8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-actuator-autoconfigure-3.3.10-sources.jar",
+          "url": "spring-boot-actuator-autoconfigure-3.3.10-sources.jar",
+          "size": 545205,
+          "sha512": "85f06b9b3b04611491a694a09debda7818f2038d50029261b8276174a59605e947cf248c716065cd1769ad2f98593388e714a0f35b6494773a66abab2ae2280c",
+          "sha256": "b0fccdc294ec0138421ff20c972747021c97cdf245e97e003662d460164eced0",
+          "sha1": "d9fce4a96e42d2a7a10107554531984bb542eebd",
+          "md5": "a845ee8620045835fcbad5f3be2052f0"
+        }
+      ]
+    }
+  ]
+}

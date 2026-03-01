@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-oauth2-resource-server",
+    "version": "6.3.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.4"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "6.3.4"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-web",
+          "version": {
+            "requires": "6.3.4"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-resource-server-6.3.4.jar",
+          "url": "spring-security-oauth2-resource-server-6.3.4.jar",
+          "size": 103856,
+          "sha512": "b1ce69a7510112b63030991bcb4e0afc9d529945770524b973d3a5c0b281b116e9e433c4ed633899adad0ac95c1f994a34df2a44e73ebbe471982f06591f5db5",
+          "sha256": "3b4f30c5879c45b801459e0d6109d8caf6289a896fd72238b7d3e0190dbb34a0",
+          "sha1": "12631d47bee1d9053df5bf357b08aed677b6a11f",
+          "md5": "ef893f764a6105437d3dd6dbada69fd8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-core",
+          "version": {
+            "requires": "6.3.4"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-oauth2-core",
+          "version": {
+            "requires": "6.3.4"
+          }
+        },
+        {
+          "group": "org.springframework.security",
+          "module": "spring-security-web",
+          "version": {
+            "requires": "6.3.4"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.14"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-security-oauth2-resource-server-6.3.4.jar",
+          "url": "spring-security-oauth2-resource-server-6.3.4.jar",
+          "size": 103856,
+          "sha512": "b1ce69a7510112b63030991bcb4e0afc9d529945770524b973d3a5c0b281b116e9e433c4ed633899adad0ac95c1f994a34df2a44e73ebbe471982f06591f5db5",
+          "sha256": "3b4f30c5879c45b801459e0d6109d8caf6289a896fd72238b7d3e0190dbb34a0",
+          "sha1": "12631d47bee1d9053df5bf357b08aed677b6a11f",
+          "md5": "ef893f764a6105437d3dd6dbada69fd8"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-resource-server-6.3.4-javadoc.jar",
+          "url": "spring-security-oauth2-resource-server-6.3.4-javadoc.jar",
+          "size": 280663,
+          "sha512": "468cf664a6034eea4c62791cbdf6f03c20056a6147bc7b8be36dd301edf1ca8e8e782d66b94f457b86428244d7c3a82bda89ee1df51620c1402adddeb4f9bc55",
+          "sha256": "139bfd9ed3c1686f44c3636a6beec9afb8befa20a00b19e59d0ce5bf3da9e408",
+          "sha1": "75ce5c7e84c551c00ffc1860754d3bf4708c593d",
+          "md5": "9d72f34c88141c226f43b1964019f398"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-oauth2-resource-server-6.3.4-sources.jar",
+          "url": "spring-security-oauth2-resource-server-6.3.4-sources.jar",
+          "size": 83513,
+          "sha512": "dc79a38e828805876e70fb33b187a85389669f1e83ccce54fb7c86b94ed53d1f0302177eeaf5f27eed3c0c0b4a38af1c1497db6d9cb386ecf16394376dd6fb03",
+          "sha256": "50c87384ede4990028c3fcb1316a93ee7d8d14358db039968256b5db2471bd01",
+          "sha1": "06a2228c4dc2c4400068a353dcfdfbd0b29579c7",
+          "md5": "1b9816dffc286ca61761faa925a040f8"
+        }
+      ]
+    }
+  ]
+}

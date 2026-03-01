@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-buildpack-platform",
+    "version": "3.3.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.14.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-parameter-names",
+          "version": {
+            "requires": "2.14.2"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna-platform",
+          "version": {
+            "requires": "5.13.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.25.0"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents.client5",
+          "module": "httpclient5",
+          "version": {
+            "requires": "5.3.1"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.0.23"
+          }
+        },
+        {
+          "group": "org.tomlj",
+          "module": "tomlj",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-buildpack-platform-3.3.10.jar",
+          "url": "spring-boot-buildpack-platform-3.3.10.jar",
+          "size": 296831,
+          "sha512": "868954611049022b35bb3f62dbb4d919ed0e5b38ee6244541a3bba70403fecb4a8f75aabb36f08c3cfcd9f4faaf60a98ba8e00a4d9b19e276988d66af8b59502",
+          "sha256": "5a32dba6d00be5611b58e13e07feb5096e303e57d328cb9c2d1f2deeee1630b4",
+          "sha1": "4ecf08fbf4b06aa469ce6e4c3452feca09f3f6f8",
+          "md5": "2a785c07c6583fb6e4a939fc2da3fc4b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.14.2"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-parameter-names",
+          "version": {
+            "requires": "2.14.2"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna-platform",
+          "version": {
+            "requires": "5.13.0"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.25.0"
+          }
+        },
+        {
+          "group": "org.apache.httpcomponents.client5",
+          "module": "httpclient5",
+          "version": {
+            "requires": "5.3.1"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.0.23"
+          }
+        },
+        {
+          "group": "org.tomlj",
+          "module": "tomlj",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-buildpack-platform-3.3.10.jar",
+          "url": "spring-boot-buildpack-platform-3.3.10.jar",
+          "size": 296831,
+          "sha512": "868954611049022b35bb3f62dbb4d919ed0e5b38ee6244541a3bba70403fecb4a8f75aabb36f08c3cfcd9f4faaf60a98ba8e00a4d9b19e276988d66af8b59502",
+          "sha256": "5a32dba6d00be5611b58e13e07feb5096e303e57d328cb9c2d1f2deeee1630b4",
+          "sha1": "4ecf08fbf4b06aa469ce6e4c3452feca09f3f6f8",
+          "md5": "2a785c07c6583fb6e4a939fc2da3fc4b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-buildpack-platform-3.3.10-javadoc.jar",
+          "url": "spring-boot-buildpack-platform-3.3.10-javadoc.jar",
+          "size": 420725,
+          "sha512": "5d0e4d3601fa32a876a23c5e53d5bf8a951114f0e749eddb770f4808be695ef13c759c10fc1454498d5835e63124da969c5c3b4adf8f7be265312b53309efc76",
+          "sha256": "6f5b63ca15aa3d7b5a66aec8098b387fc0c99a3a08691e03e252b22c8254549b",
+          "sha1": "1566156f54a2d04a7f2a996fb3dfb4771e2de80b",
+          "md5": "a10d0874740f44788ac1e47677fe4676"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-buildpack-platform-3.3.10-sources.jar",
+          "url": "spring-boot-buildpack-platform-3.3.10-sources.jar",
+          "size": 179537,
+          "sha512": "2b5b06bbe0672aaea225acf1b3527ab878ad215edbebc63bbb47d5be0b7f8ebef133fb66ab79c79e600c4071e57804669da3e72d3bd3f13637cc7e73eee70434",
+          "sha256": "32bfd5ea7bdbb763270383c74eac1200a5c9e63c7c34b111b22cb8f0cfa03a34",
+          "sha1": "8d45c0358eff87b8a653fe90f7ab2a5ed6df21eb",
+          "md5": "8f2202cbee950f2c8ffa03b39b1560ec"
+        }
+      ]
+    }
+  ]
+}

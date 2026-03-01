@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.security",
+    "module": "spring-security-crypto",
+    "version": "6.3.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "spring-security-crypto-6.3.7.jar",
+          "url": "spring-security-crypto-6.3.7.jar",
+          "size": 100227,
+          "sha512": "ab673c2d5541c6e378486c27a360dbf5d4d44cbe07e64de4e2bb1863e8a67bae7d52a0e0690110c2d397e8d0ad51ea0fe656e6e27cb9e72244593a052eef1586",
+          "sha256": "fa517a6ebb30ec92a0d1cd5d9ab87bbcb119a1619caa63cf991373d3ac4a3226",
+          "sha1": "0a3934a91c1ede33b22d013a8b31eebf59dfa9f0",
+          "md5": "4444d2cff7fbc85aa3a5451fd8153b42"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-crypto-6.3.7.jar",
+          "url": "spring-security-crypto-6.3.7.jar",
+          "size": 100227,
+          "sha512": "ab673c2d5541c6e378486c27a360dbf5d4d44cbe07e64de4e2bb1863e8a67bae7d52a0e0690110c2d397e8d0ad51ea0fe656e6e27cb9e72244593a052eef1586",
+          "sha256": "fa517a6ebb30ec92a0d1cd5d9ab87bbcb119a1619caa63cf991373d3ac4a3226",
+          "sha1": "0a3934a91c1ede33b22d013a8b31eebf59dfa9f0",
+          "md5": "4444d2cff7fbc85aa3a5451fd8153b42"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-crypto-6.3.7-javadoc.jar",
+          "url": "spring-security-crypto-6.3.7-javadoc.jar",
+          "size": 242175,
+          "sha512": "0847118fac22f6b06133b0b5ed00f5aae11f0f575f49a8749b3bfe94233a54755bec0b801abbc39964e1c578935024992375401ac602186c4796f6db1498ac63",
+          "sha256": "6a62828088f85661dbe42190a29626e2bcaeb24f0b9c074590b8e5042c5c99fa",
+          "sha1": "22faf0400296b83419ec545f391d300d26950b66",
+          "md5": "31a1d2a1f34313d1d80825547309b787"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-security-crypto-6.3.7-sources.jar",
+          "url": "spring-security-crypto-6.3.7-sources.jar",
+          "size": 86491,
+          "sha512": "343da4be00da7424200281ade7f4b08ab85ff61009813798a22a40326686296cf36a3f068a84536c7036bb90e4f5393ec1f01544de2c65d8d2db27b3e2a58227",
+          "sha256": "d094edec57761b5b1d51c9bd89eaf7fa6101605d7c37948b337409d04599c6cd",
+          "sha1": "bfabbe0bae8335cdbe66e4c422f3137c6d876cef",
+          "md5": "a5d32c9bdeba3b7d5cc67cf8b5e73bc7"
+        }
+      ]
+    }
+  ]
+}

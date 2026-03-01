@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-context",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-expression",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.12.12"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-context-6.1.17.jar",
+          "url": "spring-context-6.1.17.jar",
+          "size": 1309269,
+          "sha512": "edde2edccadb7036c1793866983b58ce8ac9893126bf21b96cdd8c6b64f32c6002b9ca0cb4bbe855028c129cabbe834446f9e1c217809d55a47a9171d6c63d3a",
+          "sha256": "93991822754a315d6a86aea36a29c83ac0282bb6eab008b38c35296611f323e3",
+          "sha1": "8c704bc90227c9441612f6e5030b414525030e76",
+          "md5": "4c7a1018cff3fdea140d22094fe4d841"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-aop",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-expression",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.12.12"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-context-6.1.17.jar",
+          "url": "spring-context-6.1.17.jar",
+          "size": 1309269,
+          "sha512": "edde2edccadb7036c1793866983b58ce8ac9893126bf21b96cdd8c6b64f32c6002b9ca0cb4bbe855028c129cabbe834446f9e1c217809d55a47a9171d6c63d3a",
+          "sha256": "93991822754a315d6a86aea36a29c83ac0282bb6eab008b38c35296611f323e3",
+          "sha1": "8c704bc90227c9441612f6e5030b414525030e76",
+          "md5": "4c7a1018cff3fdea140d22094fe4d841"
+        }
+      ]
+    }
+  ]
+}

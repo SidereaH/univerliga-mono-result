@@ -1,0 +1,184 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-tomcat",
+    "version": "3.3.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-core",
+          "version": {
+            "requires": "10.1.39"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.tomcat",
+              "module": "tomcat-annotations-api"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-el",
+          "version": {
+            "requires": "10.1.39"
+          }
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-websocket",
+          "version": {
+            "requires": "10.1.39"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.tomcat",
+              "module": "tomcat-annotations-api"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-tomcat-3.3.10.jar",
+          "url": "spring-boot-starter-tomcat-3.3.10.jar",
+          "size": 4793,
+          "sha512": "5a40f2ba58b732a0574e2d45944f8e9b1fd77f504df99c1c3f9a92ba19d0cd8cef9a0619c0a8b753a41b5d98994c23c380f9e8926329888c757618693355195d",
+          "sha256": "880e70a3cffabbda55c5a534069482ae0f0c3cbee95c431d3e6d04879e8797ae",
+          "sha1": "50235cc35b9a0606b16011cd6d0d068eb499978d",
+          "md5": "cec10872f1b889679b2953da0e0fe0f5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-core",
+          "version": {
+            "requires": "10.1.39"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.tomcat",
+              "module": "tomcat-annotations-api"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-el",
+          "version": {
+            "requires": "10.1.39"
+          }
+        },
+        {
+          "group": "org.apache.tomcat.embed",
+          "module": "tomcat-embed-websocket",
+          "version": {
+            "requires": "10.1.39"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.tomcat",
+              "module": "tomcat-annotations-api"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-tomcat-3.3.10.jar",
+          "url": "spring-boot-starter-tomcat-3.3.10.jar",
+          "size": 4793,
+          "sha512": "5a40f2ba58b732a0574e2d45944f8e9b1fd77f504df99c1c3f9a92ba19d0cd8cef9a0619c0a8b753a41b5d98994c23c380f9e8926329888c757618693355195d",
+          "sha256": "880e70a3cffabbda55c5a534069482ae0f0c3cbee95c431d3e6d04879e8797ae",
+          "sha1": "50235cc35b9a0606b16011cd6d0d068eb499978d",
+          "md5": "cec10872f1b889679b2953da0e0fe0f5"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-tomcat-3.3.10-javadoc.jar",
+          "url": "spring-boot-starter-tomcat-3.3.10-javadoc.jar",
+          "size": 4793,
+          "sha512": "efe2de3fbf31a2f09bc35ba4e2497410d5b45cb4427fcbf3231aa5ef0b338556586a9f3291ba023a7297cacf31e63e1a8e212fbc17bfbd8eaa6cb8824fa7600f",
+          "sha256": "2198b1d2a0d2e3f865dd7a7c92348e99812413694e10a32e4fc4d8a54eef4150",
+          "sha1": "5f26545b7b5579d2f824611c12056badf4e77753",
+          "md5": "d405cac62f9e0a465f6d01bcd27df69c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-tomcat-3.3.10-sources.jar",
+          "url": "spring-boot-starter-tomcat-3.3.10-sources.jar",
+          "size": 4793,
+          "sha512": "efe2de3fbf31a2f09bc35ba4e2497410d5b45cb4427fcbf3231aa5ef0b338556586a9f3291ba023a7297cacf31e63e1a8e212fbc17bfbd8eaa6cb8824fa7600f",
+          "sha256": "2198b1d2a0d2e3f865dd7a7c92348e99812413694e10a32e4fc4d8a54eef4150",
+          "sha1": "5f26545b7b5579d2f824611c12056badf4e77753",
+          "md5": "d405cac62f9e0a465f6d01bcd27df69c"
+        }
+      ]
+    }
+  ]
+}

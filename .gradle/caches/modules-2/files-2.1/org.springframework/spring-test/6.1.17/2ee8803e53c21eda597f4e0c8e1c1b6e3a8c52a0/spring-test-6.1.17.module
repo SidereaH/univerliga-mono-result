@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-test",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-test-6.1.17.jar",
+          "url": "spring-test-6.1.17.jar",
+          "size": 857617,
+          "sha512": "d93d3b2a4601497a86545a91dbd0d66be888885fd1cb3a64ce8d35a8d91f369ca88b7f1e5c6f5e0d100aacfc8d8ae5008d29515b9a40a80bdfd4d5d96d893946",
+          "sha256": "2cd7732a1b561af5bd10a90d2beda44c0decf25fc7a163691f94e9e0c6d525e4",
+          "sha1": "a305560bc65a7f8dd8170b8974d46c132dd2eb96",
+          "md5": "e2893c16a726e6e2cfa4e438c4ea21e7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-test-6.1.17.jar",
+          "url": "spring-test-6.1.17.jar",
+          "size": 857617,
+          "sha512": "d93d3b2a4601497a86545a91dbd0d66be888885fd1cb3a64ce8d35a8d91f369ca88b7f1e5c6f5e0d100aacfc8d8ae5008d29515b9a40a80bdfd4d5d96d893946",
+          "sha256": "2cd7732a1b561af5bd10a90d2beda44c0decf25fc7a163691f94e9e0c6d525e4",
+          "sha1": "a305560bc65a7f8dd8170b8974d46c132dd2eb96",
+          "md5": "e2893c16a726e6e2cfa4e438c4ea21e7"
+        }
+      ]
+    }
+  ]
+}

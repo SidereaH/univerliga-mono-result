@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-loader-tools",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.25.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.0.23"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-loader-tools-3.3.9.jar",
+          "url": "spring-boot-loader-tools-3.3.9.jar",
+          "size": 465463,
+          "sha512": "436d5c6e7f282fca5408b45624d250d6d2abe60d9c0397b4a1fd340635cc95b9abcf00fd33efb568b16605961522727ff3703f1b0f5a194263c2e27ec502e5b4",
+          "sha256": "8261b0ffb56c84c1871a62642399c0256cb5495b237f0d3b495bb1379ec9b647",
+          "sha1": "8aa5a5547363d6869d6035c42032e49ea8831c01",
+          "md5": "ab61440005ec03f451448f0381d9dd2f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.commons",
+          "module": "commons-compress",
+          "version": {
+            "requires": "1.25.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.0.23"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-loader-tools-3.3.9.jar",
+          "url": "spring-boot-loader-tools-3.3.9.jar",
+          "size": 465463,
+          "sha512": "436d5c6e7f282fca5408b45624d250d6d2abe60d9c0397b4a1fd340635cc95b9abcf00fd33efb568b16605961522727ff3703f1b0f5a194263c2e27ec502e5b4",
+          "sha256": "8261b0ffb56c84c1871a62642399c0256cb5495b237f0d3b495bb1379ec9b647",
+          "sha1": "8aa5a5547363d6869d6035c42032e49ea8831c01",
+          "md5": "ab61440005ec03f451448f0381d9dd2f"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-loader-tools-3.3.9-javadoc.jar",
+          "url": "spring-boot-loader-tools-3.3.9-javadoc.jar",
+          "size": 250234,
+          "sha512": "a31db075d3ac89868411d022acadc0e53ad5a7fe35db80da773967424bf50538752e79e2b5459a207a759369c480f2686e9fccbe721d2e63ca437a0df362c9a8",
+          "sha256": "9ec4bc0186a23ffc80c645f225478a2e74570c7039c186dbbb85b87d2819f335",
+          "sha1": "d65ad4d51f61b220e5e90ac165a70149764f7039",
+          "md5": "9dad8872459c2fa3c056cfe97f1eab9a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-loader-tools-3.3.9-sources.jar",
+          "url": "spring-boot-loader-tools-3.3.9-sources.jar",
+          "size": 75171,
+          "sha512": "50f3ba54e0c145ba8828543889a9141e5ed151ef058fb64d5df8ebedc467d0f61c493d6d26fdffc615d5f5429be2d941a4cd5eba1a844be81b6c81722930de26",
+          "sha256": "30bc7ad5f93dd542644e0708b80b1fabfd76397ecf0caa2d6877c50d180fa94d",
+          "sha1": "adb4960d901455e3a93adbab1fc767a15face4bc",
+          "md5": "b7c2c55f9aee0aa5bf988b404375bbab"
+        }
+      ]
+    }
+  ]
+}

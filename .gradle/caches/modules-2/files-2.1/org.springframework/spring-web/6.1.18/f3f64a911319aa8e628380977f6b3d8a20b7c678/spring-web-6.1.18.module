@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-web",
+    "version": "6.1.18",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.12.12"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-web-6.1.18.jar",
+          "url": "spring-web-6.1.18.jar",
+          "size": 1914552,
+          "sha512": "be501771869ad7fdbb23441c45b43c2f20659ba356a036b71357596125139bdc2dca7f53a38b49d7339d153ce18221a4ff3ce5d6e2e9dcd530e160e72767282f",
+          "sha256": "f0d987bd52dd0c5046ca58c7d24c1c77daa7bc348f9dec9b8dd7a454b8ac8981",
+          "sha1": "0639dcafd34aa4a6b46396ea83fd2be5d247c3fd",
+          "md5": "5db63f0823df0aa3c6156fcd2f22f687"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-beans",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "io.micrometer",
+          "module": "micrometer-observation",
+          "version": {
+            "requires": "1.12.12"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-web-6.1.18.jar",
+          "url": "spring-web-6.1.18.jar",
+          "size": 1914552,
+          "sha512": "be501771869ad7fdbb23441c45b43c2f20659ba356a036b71357596125139bdc2dca7f53a38b49d7339d153ce18221a4ff3ce5d6e2e9dcd530e160e72767282f",
+          "sha256": "f0d987bd52dd0c5046ca58c7d24c1c77daa7bc348f9dec9b8dd7a454b8ac8981",
+          "sha1": "0639dcafd34aa4a6b46396ea83fd2be5d247c3fd",
+          "md5": "5db63f0823df0aa3c6156fcd2f22f687"
+        }
+      ]
+    }
+  ]
+}

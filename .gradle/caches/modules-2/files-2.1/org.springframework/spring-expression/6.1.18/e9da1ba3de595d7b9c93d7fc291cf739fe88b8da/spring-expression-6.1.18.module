@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-expression",
+    "version": "6.1.18",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-expression-6.1.18.jar",
+          "url": "spring-expression-6.1.18.jar",
+          "size": 304499,
+          "sha512": "b98c7f2f1ab9f11caf60204bd61e2c7d7f37279cc569474d9d1e18be977a5b5fe7f227560760c3915c7fd53a94e2cdb25da5c0abfc8a993cbb720bc9b9aaf28e",
+          "sha256": "000757cf08ace2df92f0e07b0aa18bed40dc61605238657f21927fb718a56acf",
+          "sha1": "93658e0c3cebf6ce3e7900bc1ae954b1be9169ea",
+          "md5": "a4d6711c2b1034eed480c0f36353c845"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-expression-6.1.18.jar",
+          "url": "spring-expression-6.1.18.jar",
+          "size": 304499,
+          "sha512": "b98c7f2f1ab9f11caf60204bd61e2c7d7f37279cc569474d9d1e18be977a5b5fe7f227560760c3915c7fd53a94e2cdb25da5c0abfc8a993cbb720bc9b9aaf28e",
+          "sha256": "000757cf08ace2df92f0e07b0aa18bed40dc61605238657f21927fb718a56acf",
+          "sha1": "93658e0c3cebf6ce3e7900bc1ae954b1be9169ea",
+          "md5": "a4d6711c2b1034eed480c0f36353c845"
+        }
+      ]
+    }
+  ]
+}

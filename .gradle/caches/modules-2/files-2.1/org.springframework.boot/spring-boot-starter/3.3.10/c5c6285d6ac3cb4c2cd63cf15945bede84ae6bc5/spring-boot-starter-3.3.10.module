@@ -1,0 +1,188 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter",
+    "version": "3.3.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-logging",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.yaml",
+          "module": "snakeyaml",
+          "version": {
+            "requires": "2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-3.3.10.jar",
+          "url": "spring-boot-starter-3.3.10.jar",
+          "size": 4769,
+          "sha512": "38cbddc411660d0bbe4e3b30f2532e7727ba4a0a9b92445f78bf97ad4cb84f29f09fa513aef356f7d181ccc8d22d432c566e42b0894ce774814bce0087804e68",
+          "sha256": "65b9246881a4d4c4c3f1e4e8b792a90c0d39658ae56bc58adfc343b6fcec15ba",
+          "sha1": "3145f77acb1dfc340fe532de28aa1ef05dbb30c4",
+          "md5": "a0b53390567dd0cfdbac5a97f4cfb6cf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-autoconfigure",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-logging",
+          "version": {
+            "requires": "3.3.10"
+          }
+        },
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.18"
+          }
+        },
+        {
+          "group": "org.yaml",
+          "module": "snakeyaml",
+          "version": {
+            "requires": "2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-3.3.10.jar",
+          "url": "spring-boot-starter-3.3.10.jar",
+          "size": 4769,
+          "sha512": "38cbddc411660d0bbe4e3b30f2532e7727ba4a0a9b92445f78bf97ad4cb84f29f09fa513aef356f7d181ccc8d22d432c566e42b0894ce774814bce0087804e68",
+          "sha256": "65b9246881a4d4c4c3f1e4e8b792a90c0d39658ae56bc58adfc343b6fcec15ba",
+          "sha1": "3145f77acb1dfc340fe532de28aa1ef05dbb30c4",
+          "md5": "a0b53390567dd0cfdbac5a97f4cfb6cf"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-3.3.10-javadoc.jar",
+          "url": "spring-boot-starter-3.3.10-javadoc.jar",
+          "size": 4769,
+          "sha512": "f4898419e38f4d9a7875ed93e69e508285325923140bd3f7867926982605edbbdf49a7ef463b5d9fc6595b300b78dafc0d16e044730349c40f1f61eee2b0ef2c",
+          "sha256": "85f2e342ad2a25b0dc4dc5d0fae10f63070ca5634a149ea371683d42e104dba2",
+          "sha1": "4ec40ca3ee93ae4e3b382aa5f0f3632cf6fbfc1f",
+          "md5": "c895bc5a4de7de5373008ecbe0b5e4da"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-3.3.10-sources.jar",
+          "url": "spring-boot-starter-3.3.10-sources.jar",
+          "size": 4769,
+          "sha512": "f4898419e38f4d9a7875ed93e69e508285325923140bd3f7867926982605edbbdf49a7ef463b5d9fc6595b300b78dafc0d16e044730349c40f1f61eee2b0ef2c",
+          "sha256": "85f2e342ad2a25b0dc4dc5d0fae10f63070ca5634a149ea371683d42e104dba2",
+          "sha1": "4ec40ca3ee93ae4e3b382aa5f0f3632cf6fbfc1f",
+          "md5": "c895bc5a4de7de5373008ecbe0b5e4da"
+        }
+      ]
+    }
+  ]
+}

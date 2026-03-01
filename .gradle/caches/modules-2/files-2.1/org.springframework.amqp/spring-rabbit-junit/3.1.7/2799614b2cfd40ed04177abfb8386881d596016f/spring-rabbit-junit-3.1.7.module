@@ -1,0 +1,334 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.amqp",
+    "module": "spring-rabbit-junit",
+    "version": "3.1.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.12"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-test",
+          "version": {
+            "requires": "6.1.12"
+          }
+        },
+        {
+          "group": "com.rabbitmq",
+          "module": "amqp-client",
+          "version": {
+            "requires": "5.19.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.12"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "5.10.3"
+          }
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.24.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-junit-3.1.7.jar",
+          "url": "spring-rabbit-junit-3.1.7.jar",
+          "size": 36159,
+          "sha512": "438c2e781a51d56b733b7f6746adc3522373234e75bd3b33d0d8b2bfb714830bc817d0d4a4427bc79b057ce8931f562dff595a61987ff6f14e2edca6735d0d66",
+          "sha256": "c7b205fa507db3720783f004b08b2609b3944a4fe5feb70e3fb94dbf50670e36",
+          "sha1": "5ca0f49e41e08c4fcf220824c7a22563af6ad7ee",
+          "md5": "ea1ec61fccf8329a68d31ff98b3bbf6c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-core",
+          "version": {
+            "requires": "6.1.12"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-test",
+          "version": {
+            "requires": "6.1.12"
+          }
+        },
+        {
+          "group": "com.rabbitmq",
+          "module": "amqp-client",
+          "version": {
+            "requires": "5.19.0"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.12"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "5.10.3"
+          }
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.24.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-junit-3.1.7.jar",
+          "url": "spring-rabbit-junit-3.1.7.jar",
+          "size": 36159,
+          "sha512": "438c2e781a51d56b733b7f6746adc3522373234e75bd3b33d0d8b2bfb714830bc817d0d4a4427bc79b057ce8931f562dff595a61987ff6f14e2edca6735d0d66",
+          "sha256": "c7b205fa507db3720783f004b08b2609b3944a4fe5feb70e3fb94dbf50670e36",
+          "sha1": "5ca0f49e41e08c4fcf220824c7a22563af6ad7ee",
+          "md5": "ea1ec61fccf8329a68d31ff98b3bbf6c"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-junit-3.1.7-javadoc.jar",
+          "url": "spring-rabbit-junit-3.1.7-javadoc.jar",
+          "size": 137105,
+          "sha512": "4533ecf0593831c1f37c9999df9a930bbe5a37e1d1b969dde114ee80d8980a1ca2145f4ce7ea2f780165eda17ff6b8c6ad6f2e624b678c37291a3b0e847416dd",
+          "sha256": "55516a8970abcfd32c67f3e72323865ac6ec4798fb5bdade27179bbf794b610b",
+          "sha1": "0ccc1a75ff2e096bac4ca09ce7982148c801a701",
+          "md5": "a9d70c67dd18eb0a7c938ac2c608f972"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-rabbit-junit-3.1.7-sources.jar",
+          "url": "spring-rabbit-junit-3.1.7-sources.jar",
+          "size": 23771,
+          "sha512": "0507edfb548cb3062562253e46b97fbb0b38ea8264c6aaf2afdaa73924cfbb75ec6437803c0719e0b268938fb81e9baeb95fdcee3bf9e91e72b8666ff2998a4c",
+          "sha256": "dc6eea4d5d49b513958b5dbea03c024f875d785a47b859ca99bfe45e1ba326e8",
+          "sha1": "5901e06b53a94ec5cffb5ab0d956da61f3875d71",
+          "md5": "839ed372230387e3c617943d37f45db9"
+        }
+      ]
+    },
+    {
+      "name": "optionalApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "junit",
+          "module": "junit",
+          "version": {
+            "requires": "4.13.2"
+          },
+          "excludes": [
+            {
+              "group": "org.hamcrest",
+              "module": "hamcrest-core"
+            }
+          ]
+        },
+        {
+          "group": "org.testcontainers",
+          "module": "rabbitmq",
+          "version": {
+            "requires": "1.19.8"
+          }
+        },
+        {
+          "group": "org.testcontainers",
+          "module": "junit-jupiter",
+          "version": {
+            "requires": "1.19.8"
+          }
+        },
+        {
+          "group": "ch.qos.logback",
+          "module": "logback-classic",
+          "version": {
+            "requires": "1.4.14"
+          }
+        },
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-core",
+          "version": {
+            "requires": "2.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-junit-3.1.7.jar",
+          "url": "spring-rabbit-junit-3.1.7.jar",
+          "size": 36159,
+          "sha512": "438c2e781a51d56b733b7f6746adc3522373234e75bd3b33d0d8b2bfb714830bc817d0d4a4427bc79b057ce8931f562dff595a61987ff6f14e2edca6735d0d66",
+          "sha256": "c7b205fa507db3720783f004b08b2609b3944a4fe5feb70e3fb94dbf50670e36",
+          "sha1": "5ca0f49e41e08c4fcf220824c7a22563af6ad7ee",
+          "md5": "ea1ec61fccf8329a68d31ff98b3bbf6c"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-rabbit-junit-optional",
+          "version": "3.1.7"
+        }
+      ]
+    },
+    {
+      "name": "optionalRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "junit",
+          "module": "junit",
+          "version": {
+            "requires": "4.13.2"
+          },
+          "excludes": [
+            {
+              "group": "org.hamcrest",
+              "module": "hamcrest-core"
+            }
+          ]
+        },
+        {
+          "group": "org.testcontainers",
+          "module": "rabbitmq",
+          "version": {
+            "requires": "1.19.8"
+          }
+        },
+        {
+          "group": "org.testcontainers",
+          "module": "junit-jupiter",
+          "version": {
+            "requires": "1.19.8"
+          }
+        },
+        {
+          "group": "ch.qos.logback",
+          "module": "logback-classic",
+          "version": {
+            "requires": "1.4.14"
+          }
+        },
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-core",
+          "version": {
+            "requires": "2.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-rabbit-junit-3.1.7.jar",
+          "url": "spring-rabbit-junit-3.1.7.jar",
+          "size": 36159,
+          "sha512": "438c2e781a51d56b733b7f6746adc3522373234e75bd3b33d0d8b2bfb714830bc817d0d4a4427bc79b057ce8931f562dff595a61987ff6f14e2edca6735d0d66",
+          "sha256": "c7b205fa507db3720783f004b08b2609b3944a4fe5feb70e3fb94dbf50670e36",
+          "sha1": "5ca0f49e41e08c4fcf220824c7a22563af6ad7ee",
+          "md5": "ea1ec61fccf8329a68d31ff98b3bbf6c"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "org.springframework.amqp",
+          "name": "spring-rabbit-junit-optional",
+          "version": "3.1.7"
+        }
+      ]
+    }
+  ]
+}

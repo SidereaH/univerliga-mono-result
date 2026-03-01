@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-autoconfigure",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-autoconfigure-3.3.9.jar",
+          "url": "spring-boot-autoconfigure-3.3.9.jar",
+          "size": 1969387,
+          "sha512": "21fee238d3f1e587582fceced3e683c223a78711ee3c24ae8ea09389cab95dbcc9cc3f504dda882b508e30307b7315fe69a666dc10319c068162f262f2030847",
+          "sha256": "20b5a7070bfbce9174aba3983634631bfc849f00783016eac085767db12ac6de",
+          "sha1": "856482b5399250327248cc12c4b23972ae3c6a27",
+          "md5": "750d3393df6ce88b82ce70f582438f73"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot",
+          "version": {
+            "requires": "3.3.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-autoconfigure-3.3.9.jar",
+          "url": "spring-boot-autoconfigure-3.3.9.jar",
+          "size": 1969387,
+          "sha512": "21fee238d3f1e587582fceced3e683c223a78711ee3c24ae8ea09389cab95dbcc9cc3f504dda882b508e30307b7315fe69a666dc10319c068162f262f2030847",
+          "sha256": "20b5a7070bfbce9174aba3983634631bfc849f00783016eac085767db12ac6de",
+          "sha1": "856482b5399250327248cc12c4b23972ae3c6a27",
+          "md5": "750d3393df6ce88b82ce70f582438f73"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-autoconfigure-3.3.9-javadoc.jar",
+          "url": "spring-boot-autoconfigure-3.3.9-javadoc.jar",
+          "size": 3052044,
+          "sha512": "348a9d357d083a88a8816b549cfaa41d20f42a074c3d21e4a1c5392539b62524f5b0fec49d0e5dad9f5db724796c8b44de9ea4eb1cc1af029f182670e7d88bb7",
+          "sha256": "e4f14a309ffaded85755fe767f0210641535e3d6ac132b1a19c87ba1bc6ded61",
+          "sha1": "176b5766f01bfc22d63e149d2d17c1a5d4a97ceb",
+          "md5": "501c5cdc5b5e57d59fba30fae153c113"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-autoconfigure-3.3.9-sources.jar",
+          "url": "spring-boot-autoconfigure-3.3.9-sources.jar",
+          "size": 1134329,
+          "sha512": "51c78729d84be9f346c77a457cf908b72ca5d4a4d157b885509a1dcde0c4818fe30b0e7ef787cb315311703d8b7c19a4e162ba58d62e206ef48c9d4e90bde5b8",
+          "sha256": "8eeb97d409d6e88442d08248ba10e3a3a98c4f371d20f37719705133e6eb9f85",
+          "sha1": "fe4d3c49f5bf98c64e10de21961a2dd1f940ff7c",
+          "md5": "768fb59aab6e7f64fe0b1494e8128155"
+        }
+      ]
+    }
+  ]
+}

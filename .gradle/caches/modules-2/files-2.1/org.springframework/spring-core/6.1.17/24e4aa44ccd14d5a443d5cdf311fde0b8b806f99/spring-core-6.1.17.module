@@ -1,0 +1,82 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework",
+    "module": "spring-core",
+    "version": "6.1.17",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-jcl",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-core-6.1.17.jar",
+          "url": "spring-core-6.1.17.jar",
+          "size": 1884157,
+          "sha512": "12875892245361e3373d3820d2eeca85ef657e2d90fa9f828972f4a4f65e1519dbe8a1db9bbf5ea7dfbd025331d019e4fef5d18192d74a4e7d3b8c2f6d0c6d9b",
+          "sha256": "119efa86023e7197abf356cd9b43b816fedd80c005fdc3ddda74fd2acdf2125c",
+          "sha1": "fa713816046e5f2d020191932dd337f297332fea",
+          "md5": "cc34190ab4313cc8d72c48e48b788734"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework",
+          "module": "spring-jcl",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-core-6.1.17.jar",
+          "url": "spring-core-6.1.17.jar",
+          "size": 1884157,
+          "sha512": "12875892245361e3373d3820d2eeca85ef657e2d90fa9f828972f4a4f65e1519dbe8a1db9bbf5ea7dfbd025331d019e4fef5d18192d74a4e7d3b8c2f6d0c6d9b",
+          "sha256": "119efa86023e7197abf356cd9b43b816fedd80c005fdc3ddda74fd2acdf2125c",
+          "sha1": "fa713816046e5f2d020191932dd337f297332fea",
+          "md5": "cc34190ab4313cc8d72c48e48b788734"
+        }
+      ]
+    }
+  ]
+}

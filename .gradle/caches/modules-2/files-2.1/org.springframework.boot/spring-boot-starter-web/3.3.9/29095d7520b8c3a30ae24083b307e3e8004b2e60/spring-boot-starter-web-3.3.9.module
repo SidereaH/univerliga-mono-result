@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.springframework.boot",
+    "module": "spring-boot-starter-web",
+    "version": "3.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.12.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-json",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-tomcat",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-webmvc",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-web-3.3.9.jar",
+          "url": "spring-boot-starter-web-3.3.9.jar",
+          "size": 4804,
+          "sha512": "84c342c2556e708bbe669bf369b2e08c8283b80de68ae269fd2da68e85a49564b0c4b68e645d318d18cb3e9e560ed01eb63ea091c52cfdb053a4e349a4dc691a",
+          "sha256": "9e45a82b6b09662a10350e59496b57f32bcb6c47cd6d9abf83b929c9d68f1f91",
+          "sha1": "6dde279d1204519db02b40a4bb20c22dacceede7",
+          "md5": "d03b78c4052047403aa244d9f6e764fb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-json",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework.boot",
+          "module": "spring-boot-starter-tomcat",
+          "version": {
+            "requires": "3.3.9"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-web",
+          "version": {
+            "requires": "6.1.17"
+          }
+        },
+        {
+          "group": "org.springframework",
+          "module": "spring-webmvc",
+          "version": {
+            "requires": "6.1.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "spring-boot-starter-web-3.3.9.jar",
+          "url": "spring-boot-starter-web-3.3.9.jar",
+          "size": 4804,
+          "sha512": "84c342c2556e708bbe669bf369b2e08c8283b80de68ae269fd2da68e85a49564b0c4b68e645d318d18cb3e9e560ed01eb63ea091c52cfdb053a4e349a4dc691a",
+          "sha256": "9e45a82b6b09662a10350e59496b57f32bcb6c47cd6d9abf83b929c9d68f1f91",
+          "sha1": "6dde279d1204519db02b40a4bb20c22dacceede7",
+          "md5": "d03b78c4052047403aa244d9f6e764fb"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-web-3.3.9-javadoc.jar",
+          "url": "spring-boot-starter-web-3.3.9-javadoc.jar",
+          "size": 4804,
+          "sha512": "646e196800e2e3815cef74b0b3215822f8caa6326e41ab4886d1281348da2e850a167134697f0542cd68c30292475972f52aa99ef329090ef97bdabbace1d28c",
+          "sha256": "00d558c4dcc06a545f001ec1d964bd04ca3bb19f702345e1b79f8ee715a914cd",
+          "sha1": "7513b87bf2ea5da7710024b9e0dd7e98fa89bf84",
+          "md5": "4ef38f76c6a2f9875901a121e9b80b44"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "spring-boot-starter-web-3.3.9-sources.jar",
+          "url": "spring-boot-starter-web-3.3.9-sources.jar",
+          "size": 4804,
+          "sha512": "646e196800e2e3815cef74b0b3215822f8caa6326e41ab4886d1281348da2e850a167134697f0542cd68c30292475972f52aa99ef329090ef97bdabbace1d28c",
+          "sha256": "00d558c4dcc06a545f001ec1d964bd04ca3bb19f702345e1b79f8ee715a914cd",
+          "sha1": "7513b87bf2ea5da7710024b9e0dd7e98fa89bf84",
+          "md5": "4ef38f76c6a2f9875901a121e9b80b44"
+        }
+      ]
+    }
+  ]
+}
